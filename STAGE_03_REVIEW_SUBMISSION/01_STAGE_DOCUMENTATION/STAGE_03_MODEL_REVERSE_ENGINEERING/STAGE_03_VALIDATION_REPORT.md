@@ -14,4 +14,5 @@
 | 7 | Archive BOM/LF arithmetic (`AUD-S3-009`) & Git blob hashes | `model_sha256_hashes.json` (`3,654 - 97 = 3,557` bytes, BOM `EF BB BF`) verified against `git cat-file blob` | **PASS** |
 | 8 | Tool-template count (`AUD-S3-010`) & multilingual qualification (`AUD-S3-012`) | `11` generative + `1` embedding distinguished; tokenizer fertility marked `NOT TESTED` with 4-probe spec | **PASS** |
 | 9 | Tied-embedding 4-status classification (`AUD-S3-011`) & pinned sources (`AUD-S3-013`) | Pinned HF `config.json` SHAs & `tie_word_embeddings` verified; org-level links replaced | **PASS** |
-| 10 | Stages 0–2 & `A:\MASTER AI\Models\` preserved; `main` untouched | Verified untouched; zero installs; zero live runs | **PASS** |
+| 10 | Severity alignment (`AUD-S3-014`), 4-JSON count (`AUD-S3-015`), binary/text terminology (`AUD-S3-016`) | `AUD-S3-009` aligned to Medium; `AUD-S3-008` updated to 4 JSONs; ZIP binary separated from text `LF` blobs | **PASS** |
+| 11 | Stages 0–2 & `A:\MASTER AI\Models\` preserved; `main` untouched | Verified untouched; zero installs; zero live runs | **PASS** |
