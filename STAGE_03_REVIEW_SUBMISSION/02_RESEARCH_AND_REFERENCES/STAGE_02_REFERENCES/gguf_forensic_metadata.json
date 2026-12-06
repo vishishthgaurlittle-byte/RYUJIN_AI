@@ -1,0 +1,1804 @@
+[
+  {
+    "file": "flux-2-klein-4b-q4_0.gguf",
+    "size_bytes": 2256889280,
+    "gguf_version": 3,
+    "tensor_count": 149,
+    "kv_count": 0,
+    "metadata": {},
+    "tensor_type_counts": {
+      "BF16": 66,
+      "Q4_0": 83
+    },
+    "sample_tensors": [
+      {
+        "name": "double_blocks.0.img_attn.norm.key_norm.scale",
+        "dims": [
+          128
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "double_blocks.0.img_attn.norm.query_norm.scale",
+        "dims": [
+          128
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "double_blocks.0.img_attn.proj.weight",
+        "dims": [
+          3072,
+          3072
+        ],
+        "type": "Q4_0"
+      },
+      {
+        "name": "double_blocks.0.img_attn.qkv.weight",
+        "dims": [
+          3072,
+          9216
+        ],
+        "type": "Q4_0"
+      },
+      {
+        "name": "time_in.out_layer.weight",
+        "dims": [
+          3072,
+          3072
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "txt_in.weight",
+        "dims": [
+          7680,
+          3072
+        ],
+        "type": "BF16"
+      }
+    ]
+  },
+  {
+    "file": "flux-2-klein-4b-Q8_0.gguf",
+    "size_bytes": 4300629440,
+    "gguf_version": 3,
+    "tensor_count": 149,
+    "kv_count": 0,
+    "metadata": {},
+    "tensor_type_counts": {
+      "BF16": 69,
+      "Q8_0": 80
+    },
+    "sample_tensors": [
+      {
+        "name": "double_blocks.0.img_attn.norm.key_norm.scale",
+        "dims": [
+          128
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "double_blocks.0.img_attn.norm.query_norm.scale",
+        "dims": [
+          128
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "double_blocks.0.img_attn.proj.weight",
+        "dims": [
+          3072,
+          3072
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "double_blocks.0.img_mlp.0.weight",
+        "dims": [
+          3072,
+          18432
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "time_in.out_layer.weight",
+        "dims": [
+          3072,
+          3072
+        ],
+        "type": "BF16"
+      },
+      {
+        "name": "txt_in.weight",
+        "dims": [
+          7680,
+          3072
+        ],
+        "type": "BF16"
+      }
+    ]
+  },
+  {
+    "file": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+    "size_bytes": 844757728,
+    "gguf_version": 3,
+    "tensor_count": 519,
+    "kv_count": 22,
+    "metadata": {
+      "general.architecture": "clip",
+      "general.type": "clip-vision",
+      "general.name": "Qwen2.5 VL 3B Instruct",
+      "general.finetune": "3b-Instruct",
+      "general.basename": "Qwen2.5-VL",
+      "general.size_label": "669M",
+      "general.file_type": 7,
+      "clip.vision.projection_dim": 2048,
+      "clip.has_vision_encoder": true,
+      "clip.vision.image_size": 560,
+      "clip.vision.patch_size": 14,
+      "clip.vision.embedding_length": 1280,
+      "clip.vision.feed_forward_length": 3420,
+      "clip.vision.block_count": 32,
+      "clip.vision.attention.head_count": 16,
+      "clip.vision.image_mean": [
+        0.48145467042922974,
+        0.45782750844955444,
+        0.40821072459220886
+      ],
+      "clip.vision.image_std": [
+        0.2686295509338379,
+        0.2613025903701782,
+        0.27577710151672363
+      ],
+      "clip.projector_type": "qwen2.5vl_merger",
+      "clip.use_silu": true,
+      "clip.vision.n_wa_pattern": 8,
+      "clip.vision.attention.layer_norm_epsilon": 9.999999974752427e-07,
+      "general.quantization_version": 2
+    },
+    "tensor_type_counts": {
+      "F32": 291,
+      "Q8_0": 194,
+      "F16": 34
+    },
+    "sample_tensors": [
+      {
+        "name": "v.blk.0.attn_out.bias",
+        "dims": [
+          1280
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "v.blk.0.attn_out.weight",
+        "dims": [
+          1280,
+          1280
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "v.blk.0.attn_q.bias",
+        "dims": [
+          1280
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "v.blk.0.attn_k.bias",
+        "dims": [
+          1280
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "v.patch_embd.weight",
+        "dims": [
+          14,
+          14,
+          3,
+          1280
+        ],
+        "type": "F16"
+      },
+      {
+        "name": "v.patch_embd.weight.1",
+        "dims": [
+          14,
+          14,
+          3,
+          1280
+        ],
+        "type": "F16"
+      }
+    ]
+  },
+  {
+    "file": "mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
+    "size_bytes": 214392544,
+    "gguf_version": 3,
+    "tensor_count": 302,
+    "kv_count": 18,
+    "metadata": {
+      "general.architecture": "clip",
+      "general.type": "mmproj",
+      "general.sampling.temp": 9.999999974752427e-07,
+      "general.name": "Qwen3-ASR-0.6B",
+      "general.size_label": "188M",
+      "general.license": "apache-2.0",
+      "general.tags": [
+        "automatic-speech-recognition"
+      ],
+      "general.file_type": 7,
+      "clip.has_audio_encoder": true,
+      "clip.audio.projection_dim": 1024,
+      "clip.audio.embedding_length": 896,
+      "clip.audio.feed_forward_length": 3584,
+      "clip.audio.block_count": 18,
+      "clip.audio.attention.head_count": 14,
+      "clip.audio.num_mel_bins": 128,
+      "clip.audio.attention.layer_norm_epsilon": 9.999999747378752e-06,
+      "clip.audio.projector_type": "qwen3a",
+      "general.quantization_version": 2
+    },
+    "tensor_type_counts": {
+      "F32": 188,
+      "F16": 4,
+      "Q8_0": 110
+    },
+    "sample_tensors": [
+      {
+        "name": "a.position_embd.weight",
+        "dims": [
+          896,
+          1500
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "a.conv2d.1.bias",
+        "dims": [
+          1,
+          1,
+          480
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "a.conv2d.1.weight",
+        "dims": [
+          3,
+          3,
+          1,
+          480
+        ],
+        "type": "F16"
+      },
+      {
+        "name": "a.conv2d.2.bias",
+        "dims": [
+          1,
+          1,
+          480
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "mm.a.mlp.2.bias",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "mm.a.mlp.2.weight",
+        "dims": [
+          896,
+          1024
+        ],
+        "type": "Q8_0"
+      }
+    ]
+  },
+  {
+    "file": "phi-4-mini-instruct-q4_k_m.gguf",
+    "size_bytes": 2491874624,
+    "gguf_version": 3,
+    "tensor_count": 196,
+    "kv_count": 36,
+    "metadata": {
+      "general.architecture": "phi3",
+      "phi3.rope.scaling.attn_factor": 1.190238118171692,
+      "general.type": "model",
+      "general.name": "Phi 4 Mini Instruct",
+      "general.finetune": "instruct",
+      "general.basename": "Phi-4",
+      "general.size_label": "mini",
+      "general.license": "mit",
+      "general.license.link": "https://huggingface.co/microsoft/Phi-4-mini-instruct/resolve/main/LICENSE",
+      "general.tags": [
+        "nlp",
+        "code",
+        "text-generation"
+      ],
+      "general.languages": [
+        "multilingual",
+        "ar",
+        "zh",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "fi",
+        "fr",
+        "de",
+        "he",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "no",
+        "pl",
+        "pt",
+        "ru",
+        "es",
+        "sv",
+        "th",
+        "tr",
+        "uk"
+      ],
+      "phi3.context_length": 131072,
+      "phi3.rope.scaling.original_context_length": 4096,
+      "phi3.embedding_length": 3072,
+      "phi3.feed_forward_length": 8192,
+      "phi3.block_count": 32,
+      "phi3.attention.head_count": 24,
+      "phi3.attention.head_count_kv": 8,
+      "phi3.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+      "phi3.rope.dimension_count": 96,
+      "phi3.rope.freq_base": 10000.0,
+      "phi3.attention.sliding_window": 262144,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "gpt-4o",
+      "tokenizer.ggml.tokens": "<array[200064] of STRING>",
+      "tokenizer.ggml.token_type": "<array[200064] of INT32>",
+      "tokenizer.ggml.merges": "<array[199742] of STRING>",
+      "tokenizer.ggml.bos_token_id": 199999,
+      "tokenizer.ggml.eos_token_id": 199999,
+      "tokenizer.ggml.unknown_token_id": 199999,
+      "tokenizer.ggml.padding_token_id": 199999,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.chat_template": "{% for message in messages %}{% if message['role'] == 'system' and 'tools' in message and message['tools'] is not none %}{{ '<|' + message['role'] + '|>' + message['content'] + '<|tool|>' + message['tools'] + '<|/tool|>' + '<|end|>' }}{% else %}{{ '<|' + message['role'] + '|>' + message['content'] + '<|end|>' }}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '<|assistant|>' }}{% else %}{{ eos_token }}{% endif %}",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "F32": 67,
+      "Q6_K": 17,
+      "Q4_K": 80,
+      "Q5_K": 32
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          3072
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "rope_factors_long.weight",
+        "dims": [
+          48
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "rope_factors_short.weight",
+        "dims": [
+          48
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          3072,
+          200064
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.31.ffn_norm.weight",
+        "dims": [
+          3072
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.31.ffn_up.weight",
+        "dims": [
+          3072,
+          16384
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "size_bytes": 1117320736,
+    "gguf_version": 3,
+    "tensor_count": 339,
+    "kv_count": 26,
+    "metadata": {
+      "general.architecture": "qwen2",
+      "general.type": "model",
+      "general.name": "qwen2.5-1.5b-instruct",
+      "general.version": "v0.1",
+      "general.finetune": "qwen2.5-1.5b-instruct",
+      "general.size_label": "1.8B",
+      "qwen2.block_count": 28,
+      "qwen2.context_length": 32768,
+      "qwen2.embedding_length": 1536,
+      "qwen2.feed_forward_length": 8960,
+      "qwen2.attention.head_count": 12,
+      "qwen2.attention.head_count_kv": 2,
+      "qwen2.rope.freq_base": 1000000.0,
+      "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "general.file_type": 15,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool ... <truncated total_len=2509>",
+      "general.quantization_version": 2
+    },
+    "tensor_type_counts": {
+      "Q6_K": 29,
+      "Q4_K": 169,
+      "F32": 141
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          1536,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1536,
+          151936
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "dims": [
+          8960,
+          1536
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.9.attn_v.weight",
+        "dims": [
+          1536,
+          256
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      }
+    ]
+  },
+  {
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+    "size_bytes": 824178784,
+    "gguf_version": 3,
+    "tensor_count": 338,
+    "kv_count": 34,
+    "metadata": {
+      "general.architecture": "qwen2",
+      "general.type": "model",
+      "general.name": "Qwen Qwen2.5 Coder 1.5B Instruct",
+      "general.finetune": "Instruct",
+      "general.basename": "Qwen-Qwen2.5-Coder",
+      "general.size_label": "1.5B",
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/main/LICENSE",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen2.5 Coder 1.5B",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B",
+      "general.tags": [
+        "code",
+        "codeqwen",
+        "chat",
+        "qwen",
+        "qwen-coder",
+        "text-generation"
+      ],
+      "general.languages": [
+        "en"
+      ],
+      "qwen2.block_count": 28,
+      "qwen2.context_length": 32768,
+      "qwen2.embedding_length": 1536,
+      "qwen2.feed_forward_length": 8960,
+      "qwen2.attention.head_count": 12,
+      "qwen2.attention.head_count_kv": 2,
+      "qwen2.rope.freq_base": 1000000.0,
+      "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool ... <truncated total_len=2507>",
+      "general.quantization_version": 2,
+      "general.file_type": 12
+    },
+    "tensor_type_counts": {
+      "F32": 141,
+      "Q6_K": 1,
+      "Q3_K": 112,
+      "Q4_K": 81,
+      "Q5_K": 3
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1536,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_k.bias",
+        "dims": [
+          256
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          1536,
+          256
+        ],
+        "type": "Q3_K"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          1536,
+          8960
+        ],
+        "type": "Q3_K"
+      }
+    ]
+  },
+  {
+    "file": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+    "size_bytes": 2104932800,
+    "gguf_version": 3,
+    "tensor_count": 435,
+    "kv_count": 26,
+    "metadata": {
+      "general.architecture": "qwen2",
+      "general.type": "model",
+      "general.name": "Qwen2.5 Coder 3B Instruct AWQ",
+      "general.finetune": "Instruct-AWQ",
+      "general.basename": "Qwen2.5-Coder",
+      "general.size_label": "3B",
+      "qwen2.block_count": 36,
+      "qwen2.context_length": 32768,
+      "qwen2.embedding_length": 2048,
+      "qwen2.feed_forward_length": 11008,
+      "qwen2.attention.head_count": 16,
+      "qwen2.attention.head_count_kv": 2,
+      "qwen2.rope.freq_base": 1000000.0,
+      "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "general.file_type": 15,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool ... <truncated total_len=2507>",
+      "general.quantization_version": 2
+    },
+    "tensor_type_counts": {
+      "Q6_K": 37,
+      "Q4_K": 217,
+      "F32": 181
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "dims": [
+          11008,
+          2048
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.35.attn_v.weight",
+        "dims": [
+          2048,
+          256
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      }
+    ]
+  },
+  {
+    "file": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+    "size_bytes": 986048544,
+    "gguf_version": 3,
+    "tensor_count": 338,
+    "kv_count": 34,
+    "metadata": {
+      "general.architecture": "qwen2",
+      "general.type": "model",
+      "general.name": "Qwen2.5 Math 1.5B Instruct",
+      "general.finetune": "Instruct",
+      "general.basename": "Qwen2.5-Math",
+      "general.size_label": "1.5B",
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-Math-1.5B-Instruct/blob/main/LICENSE",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen2.5 Math 1.5B",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen2.5-Math-1.5B",
+      "general.tags": [
+        "chat",
+        "text-generation"
+      ],
+      "general.languages": [
+        "en"
+      ],
+      "qwen2.block_count": 28,
+      "qwen2.context_length": 4096,
+      "qwen2.embedding_length": 1536,
+      "qwen2.feed_forward_length": 8960,
+      "qwen2.attention.head_count": 12,
+      "qwen2.attention.head_count_kv": 2,
+      "qwen2.rope.freq_base": 10000.0,
+      "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "general.file_type": 15,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'Please reason step by step, and put your final answer within \\\\boxed{}.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- to... <truncated total_len=2513>",
+      "general.quantization_version": 2
+    },
+    "tensor_type_counts": {
+      "Q6_K": 29,
+      "F32": 141,
+      "Q4_K": 168
+    },
+    "sample_tensors": [
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1536,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "dims": [
+          8960,
+          1536
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.ffn_gate.weight",
+        "dims": [
+          1536,
+          8960
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.9.attn_v.weight",
+        "dims": [
+          1536,
+          256
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1536
+        ],
+        "type": "F32"
+      }
+    ]
+  },
+  {
+    "file": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+    "size_bytes": 1929901056,
+    "gguf_version": 3,
+    "tensor_count": 434,
+    "kv_count": 27,
+    "metadata": {
+      "general.architecture": "qwen2vl",
+      "general.type": "model",
+      "general.name": "Qwen2.5 VL 3B Instruct",
+      "general.finetune": "Instruct",
+      "general.basename": "Qwen2.5-VL",
+      "general.size_label": "3B",
+      "qwen2vl.block_count": 36,
+      "qwen2vl.context_length": 128000,
+      "qwen2vl.embedding_length": 2048,
+      "qwen2vl.feed_forward_length": 11008,
+      "qwen2vl.attention.head_count": 16,
+      "qwen2vl.attention.head_count_kv": 2,
+      "qwen2vl.rope.freq_base": 1000000.0,
+      "qwen2vl.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen2vl.rope.dimension_sections": [
+        16,
+        24,
+        24,
+        0
+      ],
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{% set image_count = namespace(value=0) %}{% set video_count = namespace(value=0) %}{% for message in messages %}{% if loop.first and message['role'] != 'system' %}<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n{% endif %}<|im_start|>{{ message['role'] }}\n{% if message['content'] is string %}{{ message['content'] }}<|im_end|>\n{% else %}{% for content in message['content'] %}{% if content['type'] == 'image' or 'image' in content or 'image_url' in content %}{% set image_count.value = im... <truncated total_len=1017>",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "F32": 181,
+      "Q6_K": 37,
+      "Q4_K": 216
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_k.bias",
+        "dims": [
+          256
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          2048,
+          256
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.35.ffn_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.35.ffn_up.weight",
+        "dims": [
+          2048,
+          11008
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "qwen3-0.6b-q4_k_m.gguf",
+    "size_bytes": 484220160,
+    "gguf_version": 3,
+    "tensor_count": 311,
+    "kv_count": 37,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.sampling.top_k": 20,
+      "general.sampling.top_p": 0.949999988079071,
+      "general.sampling.temp": 0.6000000238418579,
+      "general.name": "Qwen3 0.6B",
+      "general.basename": "Qwen3",
+      "general.size_label": "0.6B",
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen3 0.6B Base",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3-0.6B-Base",
+      "general.tags": [
+        "text-generation"
+      ],
+      "qwen3.block_count": 28,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 1024,
+      "qwen3.feed_forward_length": 3072,
+      "qwen3.attention.head_count": 16,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4168>",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "Q6_K": 29,
+      "F32": 113,
+      "Q4_K": 169
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          1024,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1024,
+          151936
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          1024,
+          1024
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          1024,
+          3072
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-0.6B-tools-Q4_K_M.gguf",
+    "size_bytes": 396705344,
+    "gguf_version": 3,
+    "tensor_count": 310,
+    "kv_count": 42,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.sampling.top_k": 20,
+      "general.sampling.top_p": 0.949999988079071,
+      "general.sampling.temp": 0.6000000238418579,
+      "general.name": "Qwen3 0.6B Tools",
+      "general.finetune": "tools",
+      "general.basename": "Qwen3",
+      "general.size_label": "0.6B",
+      "general.license": "apache-2.0",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen3 0.6B",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "general.dataset.count": 1,
+      "general.dataset.0.name": "Qwen3.8 Max Glm5.2 Kimi K3 Distillation",
+      "general.dataset.0.organization": "R0B0Tlab",
+      "general.dataset.0.repo_url": "https://huggingface.co/r0b0tlab/qwen3.8-max-glm5.2-kimi-k3-distillation",
+      "general.tags": [
+        "qwen3",
+        "qwen",
+        "tool-calling",
+        "function-calling",
+        "agents",
+        "sft",
+        "lora"
+      ],
+      "general.languages": [
+        "en"
+      ],
+      "qwen3.block_count": 28,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 1024,
+      "qwen3.feed_forward_length": 3072,
+      "qwen3.attention.head_count": 16,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4168>",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "F32": 113,
+      "Q6_K": 29,
+      "Q4_K": 168
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1024,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          1024,
+          1024
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_k_norm.weight",
+        "dims": [
+          128
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          1024,
+          3072
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-1.7B-Q3_K_M.gguf",
+    "size_bytes": 1073242208,
+    "gguf_version": 3,
+    "tensor_count": 311,
+    "kv_count": 34,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.name": "Qwen Qwen3 1.7B",
+      "general.basename": "Qwen-Qwen3",
+      "general.size_label": "1.7B",
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen3-1.7B/blob/main/LICENSE",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen3 1.7B Base",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3-1.7B-Base",
+      "general.tags": [
+        "text-generation"
+      ],
+      "qwen3.block_count": 28,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 2048,
+      "qwen3.feed_forward_length": 6144,
+      "qwen3.attention.head_count": 16,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4116>",
+      "general.quantization_version": 2,
+      "general.file_type": 12
+    },
+    "tensor_type_counts": {
+      "Q6_K": 1,
+      "F32": 113,
+      "Q3_K": 113,
+      "Q4_K": 81,
+      "Q5_K": 3
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q3_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          2048,
+          1024
+        ],
+        "type": "Q3_K"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          2048,
+          6144
+        ],
+        "type": "Q3_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-1.7B-Q4_K_M.gguf",
+    "size_bytes": 1282439264,
+    "gguf_version": 3,
+    "tensor_count": 311,
+    "kv_count": 34,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.name": "Qwen3 1.7B",
+      "general.basename": "Qwen3",
+      "general.size_label": "1.7B",
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen3-1.7B/blob/main/LICENSE",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen3 1.7B Base",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3-1.7B-Base",
+      "general.tags": [
+        "text-generation"
+      ],
+      "qwen3.block_count": 28,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 2048,
+      "qwen3.feed_forward_length": 6144,
+      "qwen3.attention.head_count": 16,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4116>",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "Q6_K": 29,
+      "F32": 113,
+      "Q4_K": 169
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2048,
+          151936
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          2048,
+          1024
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          2048,
+          6144
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "size_bytes": 2497280256,
+    "gguf_version": 3,
+    "tensor_count": 398,
+    "kv_count": 28,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.name": "Qwen3 4B Instruct Awq",
+      "general.finetune": "Instruct-awq",
+      "general.basename": "Qwen3",
+      "general.size_label": "4B",
+      "qwen3.block_count": 36,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 2560,
+      "qwen3.feed_forward_length": 9728,
+      "qwen3.attention.head_count": 32,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4100>",
+      "general.quantization_version": 2,
+      "general.file_type": 15
+    },
+    "tensor_type_counts": {
+      "F32": 145,
+      "Q6_K": 37,
+      "Q4_K": 216
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2560
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2560,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          2560,
+          1024
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_k_norm.weight",
+        "dims": [
+          128
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.35.ffn_norm.weight",
+        "dims": [
+          2560
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.35.ffn_up.weight",
+        "dims": [
+          2560,
+          9728
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-4B-Q4_K_S.gguf",
+    "size_bytes": 2383310112,
+    "gguf_version": 3,
+    "tensor_count": 398,
+    "kv_count": 32,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.name": "Qwen3-4B",
+      "general.basename": "Qwen3-4B",
+      "general.quantized_by": "Unsloth",
+      "general.size_label": "4B",
+      "general.repo_url": "https://huggingface.co/unsloth",
+      "qwen3.block_count": 36,
+      "qwen3.context_length": 40960,
+      "qwen3.embedding_length": 2560,
+      "qwen3.feed_forward_length": 9728,
+      "qwen3.attention.head_count": 32,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.padding_token_id": 151654,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4905>",
+      "general.quantization_version": 2,
+      "general.file_type": 14,
+      "quantize.imatrix.file": "Qwen3-4B-GGUF/imatrix_unsloth.dat",
+      "quantize.imatrix.dataset": "unsloth_calibration_Qwen3-4B.txt",
+      "quantize.imatrix.entries_count": 252,
+      "quantize.imatrix.chunks_count": 685
+    },
+    "tensor_type_counts": {
+      "F32": 145,
+      "Q6_K": 1,
+      "Q4_K": 244,
+      "Q5_K": 8
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2560
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2560,
+          151936
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          2560,
+          1024
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.0.attn_k_norm.weight",
+        "dims": [
+          128
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.35.ffn_norm.weight",
+        "dims": [
+          2560
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.35.ffn_up.weight",
+        "dims": [
+          2560,
+          9728
+        ],
+        "type": "Q4_K"
+      }
+    ]
+  },
+  {
+    "file": "Qwen3-ASR-0.6B-Q8_0.gguf",
+    "size_bytes": 804749536,
+    "gguf_version": 3,
+    "tensor_count": 311,
+    "kv_count": 31,
+    "metadata": {
+      "general.architecture": "qwen3vl",
+      "general.type": "model",
+      "general.sampling.temp": 9.999999974752427e-07,
+      "general.name": "Qwen3-ASR-0.6B",
+      "general.size_label": "752M",
+      "general.license": "apache-2.0",
+      "general.tags": [
+        "automatic-speech-recognition"
+      ],
+      "qwen3vl.block_count": 28,
+      "qwen3vl.context_length": 65536,
+      "qwen3vl.embedding_length": 1024,
+      "qwen3vl.feed_forward_length": 3072,
+      "qwen3vl.attention.head_count": 16,
+      "qwen3vl.attention.head_count_kv": 8,
+      "qwen3vl.rope.dimension_sections": [
+        24,
+        20,
+        20,
+        0
+      ],
+      "qwen3vl.rope.freq_base": 1000000.0,
+      "qwen3vl.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3vl.attention.key_length": 128,
+      "qwen3vl.attention.value_length": 128,
+      "qwen3vl.n_deepstack_layers": 0,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151936] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151936] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- for message in messages -%}\n{{- '<|im_start|>' + message.role + '\\n' -}}\n{%- if message.role == 'assistant' and message.reasoning_content is defined and message.reasoning_content -%}\n{{- message.reasoning_content + '<asr_text>' -}}\n{%- endif -%}\n{{- message.content + '<|im_end|>\\n' -}}\n{%- endfor -%}\n{%- if add_generation_prompt -%}{{- '<|im_start|>assistant\\n' -}}{%- endif -%}\n",
+      "tokenizer.ggml.clean_spaces": false,
+      "tokenizer.ggml.bos_token_id": 151645,
+      "tokenizer.ggml.eos_token_id": 151645,
+      "general.quantization_version": 2,
+      "general.file_type": 7
+    },
+    "tensor_type_counts": {
+      "Q8_0": 198,
+      "F32": 113
+    },
+    "sample_tensors": [
+      {
+        "name": "output.weight",
+        "dims": [
+          1024,
+          151936
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1024,
+          151936
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          1024,
+          1024
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          1024,
+          3072
+        ],
+        "type": "Q8_0"
+      }
+    ]
+  },
+  {
+    "file": "qwen3-embedding-0.6b-q8_0.gguf",
+    "size_bytes": 639150592,
+    "gguf_version": 3,
+    "tensor_count": 310,
+    "kv_count": 36,
+    "metadata": {
+      "general.architecture": "qwen3",
+      "general.type": "model",
+      "general.name": "Qwen3 Embedding 0.6B",
+      "general.basename": "Qwen3-Embedding",
+      "general.size_label": "0.6B",
+      "general.license": "apache-2.0",
+      "general.base_model.count": 1,
+      "general.base_model.0.name": "Qwen3 0.6B Base",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3-0.6B-Base",
+      "general.tags": [
+        "transformers",
+        "sentence-transformers",
+        "sentence-similarity",
+        "feature-extraction",
+        "text-embeddings-inference"
+      ],
+      "qwen3.block_count": 28,
+      "qwen3.context_length": 32768,
+      "qwen3.embedding_length": 1024,
+      "qwen3.feed_forward_length": 3072,
+      "qwen3.attention.head_count": 16,
+      "qwen3.attention.head_count_kv": 8,
+      "qwen3.rope.freq_base": 1000000.0,
+      "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen3.attention.key_length": 128,
+      "qwen3.attention.value_length": 128,
+      "qwen3.pooling_type": 3,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.tokens": "<array[151669] of STRING>",
+      "tokenizer.ggml.token_type": "<array[151669] of INT32>",
+      "tokenizer.ggml.merges": "<array[151387] of STRING>",
+      "tokenizer.ggml.eos_token_id": 151643,
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.eot_token_id": 151645,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.add_eos_token": true,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with ... <truncated total_len=4116>",
+      "general.quantization_version": 2,
+      "general.file_type": 7
+    },
+    "tensor_type_counts": {
+      "F32": 113,
+      "Q8_0": 197
+    },
+    "sample_tensors": [
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          1024,
+          151669
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "dims": [
+          1024,
+          1024
+        ],
+        "type": "Q8_0"
+      },
+      {
+        "name": "blk.0.attn_k_norm.weight",
+        "dims": [
+          128
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_norm.weight",
+        "dims": [
+          1024
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.27.ffn_up.weight",
+        "dims": [
+          1024,
+          3072
+        ],
+        "type": "Q8_0"
+      }
+    ]
+  },
+  {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "size_bytes": 1055609824,
+    "gguf_version": 3,
+    "tensor_count": 218,
+    "kv_count": 38,
+    "metadata": {
+      "general.architecture": "llama",
+      "general.type": "model",
+      "general.name": "Smollm2 1.7B 8k Mix7 Ep2 v2",
+      "general.version": "v2",
+      "general.organization": "Loubnabnl",
+      "general.finetune": "8k-mix7-ep2",
+      "general.basename": "smollm2",
+      "general.size_label": "1.7B",
+      "general.license": "apache-2.0",
+      "general.languages": [
+        "en"
+      ],
+      "llama.block_count": 24,
+      "llama.context_length": 8192,
+      "llama.embedding_length": 2048,
+      "llama.feed_forward_length": 8192,
+      "llama.attention.head_count": 32,
+      "llama.attention.head_count_kv": 32,
+      "llama.rope.freq_base": 130000.0,
+      "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+      "general.file_type": 15,
+      "llama.vocab_size": 49152,
+      "llama.rope.dimension_count": 64,
+      "tokenizer.ggml.add_space_prefix": false,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "smollm",
+      "tokenizer.ggml.tokens": "<array[49152] of STRING>",
+      "tokenizer.ggml.token_type": "<array[49152] of INT32>",
+      "tokenizer.ggml.merges": "<array[48900] of STRING>",
+      "tokenizer.ggml.bos_token_id": 1,
+      "tokenizer.ggml.eos_token_id": 2,
+      "tokenizer.ggml.unknown_token_id": 0,
+      "tokenizer.ggml.padding_token_id": 2,
+      "tokenizer.chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+      "general.quantization_version": 2,
+      "quantize.imatrix.file": "/models_out/SmolLM2-1.7B-Instruct-GGUF/SmolLM2-1.7B-Instruct.imatrix",
+      "quantize.imatrix.dataset": "/training_dir/calibration_datav3.txt",
+      "quantize.imatrix.entries_count": 168,
+      "quantize.imatrix.chunks_count": 141
+    },
+    "tensor_type_counts": {
+      "Q6_K": 25,
+      "F32": 49,
+      "Q4_K": 144
+    },
+    "sample_tensors": [
+      {
+        "name": "token_embd.weight",
+        "dims": [
+          2048,
+          49152
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.attn_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "dims": [
+          8192,
+          2048
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "blk.0.ffn_gate.weight",
+        "dims": [
+          2048,
+          8192
+        ],
+        "type": "Q4_K"
+      },
+      {
+        "name": "blk.9.attn_v.weight",
+        "dims": [
+          2048,
+          2048
+        ],
+        "type": "Q6_K"
+      },
+      {
+        "name": "output_norm.weight",
+        "dims": [
+          2048
+        ],
+        "type": "F32"
+      }
+    ]
+  }
+]

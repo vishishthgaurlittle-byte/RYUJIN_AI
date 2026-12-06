@@ -1,0 +1,97 @@
+﻿[
+    {
+        "FileName":  "flux-2-klein-4b-q4_0.gguf",
+        "SizeBytes":  2256889280,
+        "SHA256":  "9C5939D55E3AC76E3A700029770FCC5E1B873D12C2A6D22C6C3FEC217488E718"
+    },
+    {
+        "FileName":  "flux-2-klein-4b-Q8_0.gguf",
+        "SizeBytes":  4300629440,
+        "SHA256":  "0BBA6951258EC8F92D51114A8FA13E66828297BFFF58A738F52729B3EF66FA28"
+    },
+    {
+        "FileName":  "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+        "SizeBytes":  844757728,
+        "SHA256":  "980C9B2F78C04E6CFF93D277ADA09E768394F112D75DB3B4E9DEA8A69F9FB904"
+    },
+    {
+        "FileName":  "mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
+        "SizeBytes":  214392544,
+        "SHA256":  "3B5E371A03E7D14BC1B5A66F38FF3C5EEC3A99B3F96DEB72B3814DA9ADAFB16D"
+    },
+    {
+        "FileName":  "phi-4-mini-instruct-q4_k_m.gguf",
+        "SizeBytes":  2491874624,
+        "SHA256":  "55239FBD0DC947146BE056E7850D2FA3A55D0091AA2CC873767E686C3B15EEED"
+    },
+    {
+        "FileName":  "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "SizeBytes":  1117320736,
+        "SHA256":  "6A1A2EB6D15622BF3C96857206351BA97E1AF16C30D7A74EE38970E434E9407E"
+    },
+    {
+        "FileName":  "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+        "SizeBytes":  824178784,
+        "SHA256":  "0C292DAEEC7355C9D695ABF3D7DA336F3766A983762BD4B82FBDAD6D7DBCAC7E"
+    },
+    {
+        "FileName":  "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+        "SizeBytes":  2104932800,
+        "SHA256":  "724FB256BEC1FF062B2F65E4569E871AD2E95AB2A3989723D1769C54294730B7"
+    },
+    {
+        "FileName":  "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+        "SizeBytes":  986048544,
+        "SHA256":  "336D6F6973034FEA14FAE3164649DD8D81FB1DF06DEE3AA12DE26CFB04715759"
+    },
+    {
+        "FileName":  "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+        "SizeBytes":  1929901056,
+        "SHA256":  "D02FE9B69AD8CADBBD228E387667AF66612C44BED29FFC8EB1E7CAF9AC486C12"
+    },
+    {
+        "FileName":  "qwen3-0.6b-q4_k_m.gguf",
+        "SizeBytes":  484220160,
+        "SHA256":  "2DC0EE44EB39790624623CF5E2A8CC21973C4839A67FED406DD3F9B2E6B7F800"
+    },
+    {
+        "FileName":  "Qwen3-0.6B-tools-Q4_K_M.gguf",
+        "SizeBytes":  396705344,
+        "SHA256":  "67EE8CC2B60581F1327112F60038F9F6D037D04FA684646EAB3A46077B8BD011"
+    },
+    {
+        "FileName":  "Qwen3-1.7B-Q3_K_M.gguf",
+        "SizeBytes":  1073242208,
+        "SHA256":  "79AF9A932C6659AABC06D6560B8404063C79F616B136953370F9C67853E162E0"
+    },
+    {
+        "FileName":  "Qwen3-1.7B-Q4_K_M.gguf",
+        "SizeBytes":  1282439264,
+        "SHA256":  "D2387CA2DBFEE2FFABCE7120D3770DADCA0B293052BC2F0E138FDC940D9BC7B5"
+    },
+    {
+        "FileName":  "Qwen3-4B-Q4_K_M.gguf",
+        "SizeBytes":  2497280256,
+        "SHA256":  "7485FE6F11AF29433BC51CAB58009521F205840F5B4AE3A32FA7F92E8534FDF5"
+    },
+    {
+        "FileName":  "Qwen3-4B-Q4_K_S.gguf",
+        "SizeBytes":  2383310112,
+        "SHA256":  "78CEA0CCFD5FD7AF5761F7DFDEEBD2EC8F04328BE0F1E6F70E2213A6F1309BC9"
+    },
+    {
+        "FileName":  "Qwen3-ASR-0.6B-Q8_0.gguf",
+        "SizeBytes":  804749536,
+        "SHA256":  "05C9E10CECB37F6FC0CAC0E786195DBA82F12C15021F0B8A09473DBF3B6F090D"
+    },
+    {
+        "FileName":  "qwen3-embedding-0.6b-q8_0.gguf",
+        "SizeBytes":  639150592,
+        "SHA256":  "EE029816FB9615E361D9E444ABC0059827322E665C3ED9E6BC0531EFE20CDDDA"
+    },
+    {
+        "FileName":  "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+        "SizeBytes":  1055609824,
+        "SHA256":  "77665EA4815999596525C636FBEB56BA8B080B46AE85EFEF4F0D986A139834D7"
+    }
+]
