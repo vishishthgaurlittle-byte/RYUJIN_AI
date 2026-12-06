@@ -3,7 +3,7 @@
   "runtime_tag": "b13024",
   "runtime_asset": "llama-b13024-bin-win-cpu-x64.zip",
   "runtime_asset_sha256": "d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a",
-  "total_artifacts": 125,
+  "total_artifacts": 127,
   "artifacts": [
     {
       "relative_path": "stage3_arch_kv_analysis.json",
@@ -31,6 +31,11 @@
       "sha256": "3E54EDFF34BF7D473A9A4B659D3F70CB35152FC743F7853C49673DB3C53DCB31"
     },
     {
+      "relative_path": "stage3_quality_reevaluation_v3.json",
+      "size_bytes": 38057,
+      "sha256": "A38255F2799B3E8C522BFA6B745FA0F27FD7C646201A0BF656EE98465CA3BD32"
+    },
+    {
       "relative_path": "stage3_specialist_evaluation_results.json",
       "size_bytes": 1627,
       "sha256": "50E998645D2E439156F9E95DCC1A09BC1B080F9CABCCDC71BBB42358D95F7381"
@@ -54,6 +59,11 @@
       "relative_path": "stage3_tokenizer_fertility_results.csv",
       "size_bytes": 5564,
       "sha256": "3D0D3F766A51ABF0FBC6099FAC55CA0A2FA13F87B3FA074C73FEDD71AFD76D2B"
+    },
+    {
+      "relative_path": "scripts/build_quality_reevaluation_v3.py",
+      "size_bytes": 3727,
+      "sha256": "9C28B245AA2E285016CE8C886772C809DAB909F73D480F3A1F9DC20B4AA7C5C3"
     },
     {
       "relative_path": "scripts/extract_stage3_gguf_details.py",

@@ -22,10 +22,11 @@ Preserved and synchronized (`STAGE_03_EXECUTION_PLAN.md` through `STAGE_03_DOCUM
 - `stage3_environment_snapshot.json`
 - `stage3_live_benchmark_results.json` & `.csv`
 - `stage3_quality_evaluation_results.json` *(historical `HEURISTIC_SCREENING`)*
-- `stage3_quality_reevaluation_v2.json` *(deterministic `v2.0` post-log re-evaluation)*
+- `stage3_quality_reevaluation_v2.json` *(historical `v2.0` post-log re-evaluation; preserved)*
+- `stage3_quality_reevaluation_v3.json` *(read-only `v3.0` post-log classification, `AUD-S3-021`–`AUD-S3-023`)*
 - `stage3_tokenizer_fertility_results.json` & `.csv`
 - `stage3_specialist_evaluation_results.json`
 - `stage3_benchmark_manifest.json`
 - `stage3_arch_kv_analysis.json`, `stage3_tensor_flags.json`
-- `scripts/run_stage3_benchmarks.py`, `run_stage3_quality_eval.py`, `re_evaluate_stage3_quality.py`, `run_stage3_tokenizer_fertility.py`, `run_stage3_specialists.py`, `inspect_gguf_safe.py`, `extract_stage3_gguf_details.py`, `inspect_gguf.py` *(historical — preserved unexecuted)*
+- `scripts/run_stage3_benchmarks.py`, `run_stage3_quality_eval.py`, `re_evaluate_stage3_quality.py`, `build_quality_reevaluation_v3.py`, `run_stage3_tokenizer_fertility.py`, `run_stage3_specialists.py`, `inspect_gguf_safe.py`, `extract_stage3_gguf_details.py`, `inspect_gguf.py` *(historical — preserved unexecuted)*
 - `logs/` (raw `llama-bench`, `llama-cli`, `llama-completion`, `llama-server`, and `llama-mtmd-cli` logs)

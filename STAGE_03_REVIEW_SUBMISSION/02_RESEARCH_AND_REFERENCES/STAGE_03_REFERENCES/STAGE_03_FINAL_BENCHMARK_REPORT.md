@@ -28,24 +28,31 @@
 
 ---
 
-## 2. Quality Evaluation (`HEURISTIC_SCREENING` vs. `v2.0` Deterministic Re-Evaluation)
+## 2. Quality Evaluation (`HEURISTIC_SCREENING` vs. `v2.0` / `v3.0` Post-Log Re-Evaluation)
 
-**Important Classification (`AUD-S3-018`):**
-- The original `stage3_quality_evaluation_results.json` scores are **`HEURISTIC_SCREENING — NOT A VALIDATED QUALITY RANKING`**.
-- **Known Heuristic Weaknesses:** (1) `Q-RSN-01` matched `"Carol"` inside `<think>` prompt restatements; (2) `Q-LNG-01` checked script presence without validating sentence structure or repetition; (3) `Q-COD-01` checked substrings without syntax/execution validation; (4) `Q-TOL-01` accepted Markdown-fenced JSON; (5) `Q-MTH-01` failed to distinguish `160`-token truncation from incorrect math.
-- **Deterministic Post-Log Re-Evaluation (`stage3_quality_reevaluation_v2.json`):** Re-evaluated saved raw logs without re-running models (`ast.parse` + disposable sandbox execution for `Q-COD-01`; strict fence-free `json.loads` for `Q-TOL-01`; explicit `LENGTH_CENSORED` for unclosed `[Start thinking]` / `160`-token truncation; `NOT_VALIDATED_SEMANTIC` for non-degenerate Hindi/Hinglish):
+**Important Classifications (`AUD-S3-018`, `AUD-S3-021`, `AUD-S3-022`, `AUD-S3-023`):**
+- Historical `stage3_quality_evaluation_results.json`: **`HEURISTIC_SCREENING — NOT A VALIDATED QUALITY RANKING`**.
+- Post-log `v2.0` / `v3.0` datasets (`stage3_quality_reevaluation_v2.json` & `stage3_quality_reevaluation_v3.json`): **`LIMITED POST-LOG STRUCTURAL AND RULE-BASED EVALUATION — NOT A VALIDATED QUALITY BENCHMARK`** (no overall model score or ranking is computed).
+- **Per-Dimension Classifications & Limitations (`AUD-S3-021`, `AUD-S3-022`, `AUD-S3-023`):**
+  - `Q-GEN-01`: **`LIMITED REQUIREMENT-KEYWORD SCREEN — NOT SEMANTICALLY VALIDATED`**.
+  - `Q-RSN-01`: Rule-based final-answer check requiring Carol to be identified as shortest (not merely mentioned in `<think>`).
+  - `Q-MTH-01`: **`LIMITED EXACT-ANSWER CHECK — NOT A GENERAL MATHEMATICAL EVALUATOR`** (regex `\b36\b` only).
+  - `Q-COD-01`: **`LOCAL_SUBPROCESS_TEST_PASS — NOT SANDBOX-VERIFIED`** (`AUD-S3-021`, High): `eval_code_in_sandbox()` in `re_evaluate_stage3_quality.py` ran generated Python in a normal local Windows subprocess with a 5s timeout and **no** OS/filesystem/network/privilege isolation (`v3.0` did not re-execute any generated code).
+  - `Q-TOL-01`: **`STRUCTURED OUTPUT GENERATION TESTED — LIVE TOOL EXECUTION NOT TESTED`**.
+  - `Q-LNG-01`: Script/repetition screen only; non-repetitive Hindi/Hinglish outputs remain **`NOT_VALIDATED_SEMANTIC`**.
+  - **Token Counts (`AUD-S3-023`):** `llama-cli b13024` logs print `[ Prompt: X t/s | Generation: Y t/s ]` without token counts (`gen_tokens = TOKEN_COUNT_UNAVAILABLE`), so truncation is classified as **`UNCLOSED_THINKING_TRUNCATION`** where unclosed `[Start thinking]` is directly observed in the log.
 
-| Model | Hist. Heuristic | `Q-GEN-01` | `Q-RSN-01` | `Q-MTH-01` | `Q-COD-01` (Sandbox) | `Q-TOL-01` (Strict Raw JSON) | `Q-LNG-01` |
+| Model | Hist. Heuristic | `Q-GEN-01` | `Q-RSN-01` | `Q-MTH-01` | `Q-COD-01` (`v3` Non-Sandboxed) | `Q-TOL-01` (Strict Raw JSON) | `Q-LNG-01` |
 |---|---:|---|---|---|---|---|---|
-| `qwen3-0.6b-q4_k_m` | `8/12` | PASS | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | **PASS_STRICT_RAW_JSON** | `LENGTH_CENSORED` |
+| `qwen3-0.6b-q4_k_m` | `8/12` | PASS | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | **PASS_STRICT_RAW_JSON** | `UNCLOSED_THINKING_TRUNCATION` |
 | `Qwen3-0.6B-tools-Q4_K_M` | `4/4` | PASS | — | — | — | `FAIL_FENCED_OR_PROSE` | — |
 | `qwen2.5-1.5b-instruct-q4_k_m` | `10/12` | PASS | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `NOT_VALIDATED_SEMANTIC` |
-| `Qwen3-1.7B-Q4_K_M` | `6/12` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `FAIL_MALFORMED` | `LENGTH_CENSORED` |
-| `SmolLM2-1.7B-Instruct-Q4_K_M` | `9/12` | PASS | PASS | FAIL | **PASS** | **PASS_STRICT_RAW_JSON** | `NOT_VALIDATED_SEMANTIC` |
+| `Qwen3-1.7B-Q4_K_M` | `6/12` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `FAIL_MALFORMED` | `UNCLOSED_THINKING_TRUNCATION` |
+| `SmolLM2-1.7B-Instruct-Q4_K_M` | `9/12` | PASS | PASS | FAIL | **`LOCAL_SUBPROCESS_TEST_PASS — NOT SANDBOX-VERIFIED`** | **PASS_STRICT_RAW_JSON** | `NOT_VALIDATED_SEMANTIC` |
 | `Qwen2.5-Coder-1.5B-Q3_K_M` | `8/12` | FAIL | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `FAIL_NO_DEVANAGARI` |
 | `Qwen2.5-Math-1.5B-Instruct-Q4_K_M` | `5/12` | FAIL | PASS | FAIL | FAIL | `FAIL_MALFORMED` | `FAIL_NO_DEVANAGARI` |
-| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | `9/12` | PASS | PASS | FAIL | **PASS** | `FAIL_FENCED_OR_PROSE` | `FAIL_REPETITION` |
+| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | `9/12` | PASS | PASS | FAIL | **`LOCAL_SUBPROCESS_TEST_PASS — NOT SANDBOX-VERIFIED`** | `FAIL_FENCED_OR_PROSE` | `FAIL_REPETITION` |
 | `phi-4-mini-instruct-q4_k_m` | `10/12` | PASS | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `NOT_VALIDATED_SEMANTIC` |
-| `Qwen3-4B-Q4_K_M` | `5/12` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` |
+| `Qwen3-4B-Q4_K_M` | `5/12` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` | `UNCLOSED_THINKING_TRUNCATION` |
 
-*Note: `Qwen3-4B-Q4_K_M` (6/6) and `Qwen3-1.7B-Q4_K_M` (5/6) were `LENGTH_CENSORED` before emitting a final answer; this does **not** prove inability to solve those tasks if given a larger token budget.*
+*Note: Unclosed `[Start thinking]` truncation does **not** prove inability to solve those tasks if given a larger token budget.*
