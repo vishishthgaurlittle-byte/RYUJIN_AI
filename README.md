@@ -3,11 +3,13 @@
 **RYUJIN** is a long-term, independent, local-first personal AI ecosystem engineered for Windows across **6 phases and 18 gated stages**.
 
 > [!IMPORTANT]
-> **Governance & Decision Disclaimer:**
-> - **Stage 0 (Requirements & Governance):** Accepted and Finalized.
-> - **Stage 1 (Research Environment & Reverse-Engineering Headquarters):** Complete locally — **awaiting independent review and user acceptance**.
-> - **Stage 2 (Existing Model & Resource Inventory Audit):** **Not started and not authorized.**
-> - All requirements (`RYJ-*`), tool recommendations (`PROP-S1-*`), and architectural options (`DEC-002`–`DEC-008`) marked `PROPOSED` or `UNRESOLVED` are **not** approved architecture decisions. Only `DEC-001` (project root) is approved.
+> **Governance & Stage Status (`AUD-REPO-001`):**
+> - **Stage 0 (Requirements & Governance):** **ACCEPTED**
+> - **Stage 1 (Research Environment & Reverse-Engineering Headquarters):** **ACCEPTED**
+> - **Stage 2 (Existing Model & Resource Inventory Audit):** **ACCEPTED**
+> - **Stage 3 (Model Reverse Engineering & Benchmarking):** **IN PROGRESS / NOT ACCEPTED** (Review package under `STAGE_03_REVIEW_SUBMISSION/`)
+> - **Stage 4 (AI Architecture & Brain Design):** **NOT AUTHORIZED**
+> - All requirements (`RYJ-*`), tool recommendations (`PROP-S1-*`), and architectural options (`DEC-002`–`DEC-008`) marked `PROPOSED` or `UNRESOLVED` remain unapproved until explicit stage authorization. Only `DEC-001` (project root) is approved.
 
 ---
 

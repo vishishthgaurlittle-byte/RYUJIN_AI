@@ -1,0 +1,59 @@
+file,tier,status,pre_free_ram_gib,admission_gate_gib,n_threads,n_depth,n_prompt,n_gen,avg_ts,stddev_ts,peak_ws_mb
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,2,0,128,0,31.42,14.75,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,2,0,0,32,11.36,3.89,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,0,128,0,40.7,7.22,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,0,0,32,9.92,4.54,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,2048,128,0,13.65,2.44,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,2048,0,32,2.13,0.8,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,4096,128,0,11.8,0.0,1621.9
+qwen3-0.6b-q4_k_m.gguf,Priority A,TESTED,6.415,3.5,4,4096,0,32,0.93,0.0,1621.9
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,2,0,128,0,11.71,3.32,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,2,0,0,32,3.08,0.45,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,0,128,0,14.81,1.98,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,0,0,32,3.05,1.17,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,2048,128,0,12.78,1.32,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,2048,0,32,2.4,0.21,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,4096,128,0,5.64,0.0,1925.84
+qwen2.5-1.5b-instruct-q4_k_m.gguf,Priority A,TESTED,6.48,4.5,4,4096,0,32,2.18,0.0,1925.84
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,2,0,128,0,14.09,2.0,2314.69
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,2,0,0,32,4.18,1.42,2314.69
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,4,0,128,0,13.55,2.45,2314.69
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,4,0,0,32,3.38,0.65,2314.69
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,4,2048,128,0,10.21,2.32,2314.69
+Qwen3-1.7B-Q4_K_M.gguf,Priority A,TESTED,6.185,4.5,4,2048,0,32,1.65,0.25,2314.69
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,2,0,128,0,13.22,1.53,2642.41
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,2,0,0,32,3.23,0.74,2642.41
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,4,0,128,0,12.65,1.33,2642.41
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,4,0,0,32,2.89,0.31,2642.41
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,4,2048,128,0,10.93,2.7,2642.41
+SmolLM2-1.7B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.405,4.5,4,2048,0,32,1.29,0.1,2642.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,2,0,128,0,16.84,1.03,1286.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,2,0,0,32,5.9,0.82,1286.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,4,0,128,0,24.48,0.43,1286.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,4,0,0,32,3.98,1.89,1286.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,4,2048,128,0,17.09,3.36,1286.41
+Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf,Priority A,TESTED,6.551,4.5,4,2048,0,32,2.83,0.21,1286.41
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,2,0,128,0,14.64,3.64,1797.05
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,2,0,0,32,3.71,0.55,1797.05
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,4,0,128,0,15.1,2.45,1797.05
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,4,0,0,32,3.8,0.84,1797.05
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,4,2048,128,0,12.31,2.32,1797.05
+Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf,Priority A,TESTED,6.707,4.5,4,2048,0,32,2.61,0.95,1797.05
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,2,0,128,0,7.95,1.43,3421.56
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,2,0,0,32,2.51,0.62,3421.56
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,4,0,128,0,10.14,0.56,3421.56
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,4,0,0,32,2.5,0.38,3421.56
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,4,2048,128,0,7.05,0.0,3421.56
+qwen2.5-coder-3b-instruct-q4_k_m (1).gguf,Priority B,TESTED,6.889,5.8,4,2048,0,32,1.59,0.0,3421.56
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,2,0,128,0,6.54,0.97,4318.94
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,2,0,0,32,1.8,0.06,4318.94
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,4,0,128,0,7.56,1.01,4318.94
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,4,0,0,32,1.84,0.3,4318.94
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,4,2048,128,0,5.88,0.0,4318.94
+phi-4-mini-instruct-q4_k_m.gguf,Priority B,TESTED,7.036,5.8,4,2048,0,32,0.86,0.0,4318.94
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,2,0,128,0,5.32,0.2,4828.8
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,2,0,0,32,1.94,0.51,4828.8
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,4,0,128,0,6.44,0.77,4828.8
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,4,0,0,32,1.51,0.14,4828.8
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,4,2048,128,0,4.84,0.0,4828.8
+Qwen3-4B-Q4_K_M.gguf,Priority B,TESTED,7.254,6.5,4,2048,0,32,0.67,0.0,4828.8

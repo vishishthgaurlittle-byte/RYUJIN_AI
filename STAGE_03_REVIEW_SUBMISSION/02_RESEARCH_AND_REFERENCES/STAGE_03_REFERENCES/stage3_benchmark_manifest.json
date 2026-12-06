@@ -1,0 +1,624 @@
+{
+  "stage": "03",
+  "runtime_tag": "b13024",
+  "runtime_asset": "llama-b13024-bin-win-cpu-x64.zip",
+  "runtime_asset_sha256": "d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a",
+  "total_artifacts": 123,
+  "artifacts": [
+    {
+      "relative_path": "stage3_arch_kv_analysis.json",
+      "size_bytes": 26169,
+      "sha256": "B146FBCAA6437304231B1230B04A067CC733F01744416906D2EDA87E24AC98F5"
+    },
+    {
+      "relative_path": "stage3_environment_snapshot.json",
+      "size_bytes": 950,
+      "sha256": "69D14754BAF6F2D3DC7CAC218E20134EFDA139F954E73CE919F2C2D572FC6217"
+    },
+    {
+      "relative_path": "stage3_live_benchmark_results.json",
+      "size_bytes": 94374,
+      "sha256": "2A75C9C755D2A0914DC7960F509B80A285B862B54E898AB59940A4634B92FAA9"
+    },
+    {
+      "relative_path": "stage3_quality_evaluation_results.json",
+      "size_bytes": 39703,
+      "sha256": "623A3F631400CA8842286832EB43F8E783376950345E213CBE629768705AF748"
+    },
+    {
+      "relative_path": "stage3_specialist_evaluation_results.json",
+      "size_bytes": 1627,
+      "sha256": "50E998645D2E439156F9E95DCC1A09BC1B080F9CABCCDC71BBB42358D95F7381"
+    },
+    {
+      "relative_path": "stage3_tensor_flags.json",
+      "size_bytes": 43437,
+      "sha256": "28EE7D04C06BE7F58DBEB21AA30E1F45696F2169B8F084B9D1E595C2F503BEB6"
+    },
+    {
+      "relative_path": "stage3_tokenizer_fertility_results.json",
+      "size_bytes": 33283,
+      "sha256": "557A8A6DA12032D43CCDE8CDD3E4A72743E382C01F4473465B94B46AEDAA030A"
+    },
+    {
+      "relative_path": "stage3_live_benchmark_results.csv",
+      "size_bytes": 5276,
+      "sha256": "F7635B166F0FADF26F1A6B0164E4D6C9F6CB98175FACA1BAEEA1691BFD3A6180"
+    },
+    {
+      "relative_path": "stage3_tokenizer_fertility_results.csv",
+      "size_bytes": 5564,
+      "sha256": "3D0D3F766A51ABF0FBC6099FAC55CA0A2FA13F87B3FA074C73FEDD71AFD76D2B"
+    },
+    {
+      "relative_path": "scripts/extract_stage3_gguf_details.py",
+      "size_bytes": 8018,
+      "sha256": "39AC44AD889BA59D88F143F334CF7B922746A4884D3DBBA003F32EB20188376B"
+    },
+    {
+      "relative_path": "scripts/inspect_gguf.py",
+      "size_bytes": 5379,
+      "sha256": "E19C5D399443346EC8FA097C725DFD2582035181E36BA88A4612CDE8EBA8FA63"
+    },
+    {
+      "relative_path": "scripts/inspect_gguf_safe.py",
+      "size_bytes": 7269,
+      "sha256": "73CD84D894DDEB8EA422B36CD7D74EFF9FE307C6DD184EA78EDC48D084566A93"
+    },
+    {
+      "relative_path": "scripts/run_stage3_benchmarks.py",
+      "size_bytes": 12095,
+      "sha256": "9712C1767EDF98C493168BADFD02328BAC58C49D4408F2BC0828F0B02164EBB6"
+    },
+    {
+      "relative_path": "scripts/run_stage3_quality_eval.py",
+      "size_bytes": 8431,
+      "sha256": "70B98A77C5AC4E006A24963440C23BB443AFFFFE18350D6F3EA96CD8C6DF6B64"
+    },
+    {
+      "relative_path": "scripts/run_stage3_specialists.py",
+      "size_bytes": 8995,
+      "sha256": "4E5E8D95FF8572EC1A951C4C9CB96897F01302D2403587BDCCEF851A5A53FDB2"
+    },
+    {
+      "relative_path": "scripts/run_stage3_tokenizer_fertility.py",
+      "size_bytes": 4693,
+      "sha256": "E6948409555D9BBBC6C96BD1A068F7CB66430FC5F75C7613CB1AA9FB15408D9A"
+    },
+    {
+      "relative_path": "logs/bench_phi-4-mini-instruct-q4_k_m_d0.log",
+      "size_bytes": 4471,
+      "sha256": "A1451C95EBAB86A252B7AC196F4B5903E61ACA1F112F85BE2EEB27E75063290A"
+    },
+    {
+      "relative_path": "logs/bench_phi-4-mini-instruct-q4_k_m_d0_t2.log",
+      "size_bytes": 3161,
+      "sha256": "BCC74E9737379826E196F86A1E641B65915B507258713ED71E6FAF5E83570632"
+    },
+    {
+      "relative_path": "logs/bench_phi-4-mini-instruct-q4_k_m_d0_t4.log",
+      "size_bytes": 3163,
+      "sha256": "AD72234CE76EF063E1E67253019583F2A96E1871682AD1B5A8225DF96C2EA91C"
+    },
+    {
+      "relative_path": "logs/bench_phi-4-mini-instruct-q4_k_m_d2048.log",
+      "size_bytes": 3067,
+      "sha256": "34CF98ED2A55D432244797CA4CED136094915D2821EB3FE17ED1BADEC70957AF"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-1.5b-instruct-q4_k_m_d0.log",
+      "size_bytes": 4487,
+      "sha256": "1B99598C1B93C042AD454DC3A4A696AE77B6E10138E5340C6DC6904A7CEE7BD0"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-1.5b-instruct-q4_k_m_d0_t2.log",
+      "size_bytes": 3172,
+      "sha256": "61AD3C713630F54B94FCB0E13FAE8581C6507C6887D96BC24F388A370384E944"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-1.5b-instruct-q4_k_m_d0_t4.log",
+      "size_bytes": 3171,
+      "sha256": "DB97F8BA64ACFB419E3C341956D495E9D13B77B9C0C48CEFFB1F26D2C9B254C2"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-1.5b-instruct-q4_k_m_d2048.log",
+      "size_bytes": 3183,
+      "sha256": "BBDF692D21B2DB505BD1770D451E5C472A49FD82EF7F9A27214234F2A86F8CDE"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-1.5b-instruct-q4_k_m_d4096.log",
+      "size_bytes": 3078,
+      "sha256": "901002A353AFA151FB58B0BDE086B6F64B706534127ECB8892CD802BEFA0FC4B"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_d0.log",
+      "size_bytes": 4506,
+      "sha256": "B2FB1AB7901809A51C432E6559C5846E200ECCB5A02962DC8E8783F53393B1CB"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_d0_t2.log",
+      "size_bytes": 3181,
+      "sha256": "A9393DABAEFE5CDC290F7EC21CB213711DD3D5EC56B559E8E85F0B8AA6564A13"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_d0_t4.log",
+      "size_bytes": 3182,
+      "sha256": "70DA7D448ABA014C54094B1074541A309EEDFC66383A39126C301ACC2FF183B7"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_d2048.log",
+      "size_bytes": 3195,
+      "sha256": "33740A80BD85135793B6A30599F83C0BEC723602C569762AD6C0E59E1C87266F"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-coder-3b-instruct-q4_k_m_(1)_d0.log",
+      "size_bytes": 4513,
+      "sha256": "CE51EB4BAC266D6D9C29656CEC70EEB21173E917069344CEDEC93A86AD17A0C6"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-coder-3b-instruct-q4_k_m_(1)_d0_t2.log",
+      "size_bytes": 3195,
+      "sha256": "67C5368A3495B0CB63FE6CD15F24B4EA021D7196857838EBBDD1FDE7274F55EA"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-coder-3b-instruct-q4_k_m_(1)_d0_t4.log",
+      "size_bytes": 3192,
+      "sha256": "37E5115EB74B3F1E3CC8F5968ADED92265AC623E48EB6F255DBD3DFEAA8F84BF"
+    },
+    {
+      "relative_path": "logs/bench_qwen2.5-coder-3b-instruct-q4_k_m_(1)_d2048.log",
+      "size_bytes": 3098,
+      "sha256": "6796B6B26888E22FBECD78876A97579C20A04DB1794A87FE37D5BF036DCDB62B"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Math-1.5B-Instruct-Q4_K_M_d0.log",
+      "size_bytes": 4510,
+      "sha256": "9C0267DDCDEDADB0CBCA89C8245C777F67264CAB14F5E26C60FAC3148A9DC7FE"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Math-1.5B-Instruct-Q4_K_M_d0_t2.log",
+      "size_bytes": 3180,
+      "sha256": "B46A1C9E3714A9AA601E0BB851B310C30A3FED8570525DDC632CEDF008FA26B0"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Math-1.5B-Instruct-Q4_K_M_d0_t4.log",
+      "size_bytes": 3182,
+      "sha256": "4347B1A3464BD4416A0C5DA28D4228ACB70D9E4FA8BFE7C762E6C352B0828AEE"
+    },
+    {
+      "relative_path": "logs/bench_Qwen2.5-Math-1.5B-Instruct-Q4_K_M_d2048.log",
+      "size_bytes": 3194,
+      "sha256": "6CA7F86497F5AFA7EF635E9B7ECA8AF346784A6673C747EEF9AB12FC5CDD15A6"
+    },
+    {
+      "relative_path": "logs/bench_qwen3-0.6b-q4_k_m_d0.log",
+      "size_bytes": 4432,
+      "sha256": "E82E0B40E757258595470E04BF09E8683129CAC83DFF1BA188C7C172A73A96C9"
+    },
+    {
+      "relative_path": "logs/bench_qwen3-0.6b-q4_k_m_d0_t2.log",
+      "size_bytes": 3131,
+      "sha256": "7F399F756E0E1FFDC95861037806D7BCA6621AC50EE97D84232D0C09D0E12F78"
+    },
+    {
+      "relative_path": "logs/bench_qwen3-0.6b-q4_k_m_d0_t4.log",
+      "size_bytes": 3126,
+      "sha256": "BA5AD46A29A6A6C40E01FCC9C4AF235B39B077B2004F8F31F95130E53892ACFB"
+    },
+    {
+      "relative_path": "logs/bench_qwen3-0.6b-q4_k_m_d2048.log",
+      "size_bytes": 3144,
+      "sha256": "C11D271288F381E95B5905ED87CE45E02E8648C255013E878DB8F5B7B515B174"
+    },
+    {
+      "relative_path": "logs/bench_qwen3-0.6b-q4_k_m_d4096.log",
+      "size_bytes": 3042,
+      "sha256": "02625A1BE636C2284E041F06FBAD69ADE42B829485E8ABC1E291A06E7BE4C0E4"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-1.7B-Q4_K_M_d0.log",
+      "size_bytes": 4441,
+      "sha256": "414E76B3A938AF57F3E85845194731271C9FAA26AAF9B7D6C6DD7F6F2424EBCA"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-1.7B-Q4_K_M_d0_t2.log",
+      "size_bytes": 3135,
+      "sha256": "8F0718D712D9064A350F844FB73A45333234EDA292EECA2E49125704ACEA1353"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-1.7B-Q4_K_M_d0_t4.log",
+      "size_bytes": 3136,
+      "sha256": "F48D3D97689CD9DFC90C381B1891F030E12411DEEE07C808C688A607A0A02B2E"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-1.7B-Q4_K_M_d2048.log",
+      "size_bytes": 3151,
+      "sha256": "C23B7521042F3D062C24EBC55C176A9E310BD777F5731A3B35B4778C928C36CF"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-4B-Q4_K_M_d0.log",
+      "size_bytes": 1863,
+      "sha256": "F1B6968FC5DFA9964749B804FA5C2B0D8E0B99CA9280A8C9A272AEC53DE9CC06"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-4B-Q4_K_M_d0_t2.log",
+      "size_bytes": 3130,
+      "sha256": "D4CEFA9B061DFBC1CB92F97E38B1467082A35337879FBF40BEF744F2086DD287"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-4B-Q4_K_M_d0_t4.log",
+      "size_bytes": 3131,
+      "sha256": "5FDC99AAF14E027CC89244C58FE615E214097533912D44ED944982D2EC1B51D9"
+    },
+    {
+      "relative_path": "logs/bench_Qwen3-4B-Q4_K_M_d2048.log",
+      "size_bytes": 3036,
+      "sha256": "65DAAC9D2E70CDDB6C23CF54928C23ADF2A8A8447E2EEC89BB8E38ACCB138D2E"
+    },
+    {
+      "relative_path": "logs/bench_SmolLM2-1.7B-Instruct-Q4_K_M_d0.log",
+      "size_bytes": 4476,
+      "sha256": "4536AAB248027E9F6D1141DEF8DACF7AFC182641AF4584389A1F07DD78176800"
+    },
+    {
+      "relative_path": "logs/bench_SmolLM2-1.7B-Instruct-Q4_K_M_d0_t2.log",
+      "size_bytes": 3165,
+      "sha256": "3F2C7D8B97A3794F0B7D48DFA50B42AE3843CEA1DEED19C27B13A2D15B77184F"
+    },
+    {
+      "relative_path": "logs/bench_SmolLM2-1.7B-Instruct-Q4_K_M_d0_t4.log",
+      "size_bytes": 3168,
+      "sha256": "E01D764F85F1048F2EA7095A1C7A7F7FFB9F466ABF99424E114709BA75C30A50"
+    },
+    {
+      "relative_path": "logs/bench_SmolLM2-1.7B-Instruct-Q4_K_M_d2048.log",
+      "size_bytes": 3180,
+      "sha256": "ED0605D2A544CC2D62C02A8BB0E96C3EA58DA85311C14CB1525D4B8D74FFD8E9"
+    },
+    {
+      "relative_path": "logs/cold_phi-4-mini-instruct-q4_k_m.log",
+      "size_bytes": 2679,
+      "sha256": "4C30427D4846E74B13F28F70BC9800522707ED651AF62F46D0B07FC0D473BFAB"
+    },
+    {
+      "relative_path": "logs/cold_qwen2.5-1.5b-instruct-q4_k_m.log",
+      "size_bytes": 2709,
+      "sha256": "492BF061A7E1AA5F3983ACE9A297241AEFBB440239200362D64F510EF395D41C"
+    },
+    {
+      "relative_path": "logs/cold_Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.log",
+      "size_bytes": 2718,
+      "sha256": "BF8DA1439141E8F13BBD8A5BCD82FB5D62F541480DA55092E70DE4793BE98B9C"
+    },
+    {
+      "relative_path": "logs/cold_qwen2.5-coder-3b-instruct-q4_k_m_(1).log",
+      "size_bytes": 2722,
+      "sha256": "BED98AE75158DBA8801369FD3A6B4943984673C87302A6EDE389728EACA44240"
+    },
+    {
+      "relative_path": "logs/cold_Qwen2.5-Math-1.5B-Instruct-Q4_K_M.log",
+      "size_bytes": 2708,
+      "sha256": "1205A35DC26270483B94DD672B1E4831B9C8F168CECF05B4C289A6320424B304"
+    },
+    {
+      "relative_path": "logs/cold_qwen3-0.6b-q4_k_m.log",
+      "size_bytes": 2682,
+      "sha256": "FF987A531BBA00B0AD64F5B7750C3B69BF8C3E5D9AC003797A9BD653106868F6"
+    },
+    {
+      "relative_path": "logs/cold_Qwen3-1.7B-Q4_K_M.log",
+      "size_bytes": 2686,
+      "sha256": "EB8C98ECAD1E0274AC43667B1B9506E51DDD2EA33485AB47A163A1A6B2EBA492"
+    },
+    {
+      "relative_path": "logs/cold_Qwen3-4B-Q4_K_M.log",
+      "size_bytes": 2698,
+      "sha256": "5C9306BA8F7A3DF4C3EBF0DB5C9BEB29CB8DA742D051535CC99DEC6B91F726A5"
+    },
+    {
+      "relative_path": "logs/cold_SmolLM2-1.7B-Instruct-Q4_K_M.log",
+      "size_bytes": 2507,
+      "sha256": "B413647A7B5CAF89B8F0CDB013F4D56B812968BF6E2F4F946F3220B63D43491D"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-COD-01.log",
+      "size_bytes": 2988,
+      "sha256": "0B370347D6B9540F09C78F3B3B3477E067D7523A65A584D2F6E35752F7DB8507"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-GEN-01.log",
+      "size_bytes": 1935,
+      "sha256": "8F86F890827688F40ED904519A0E4CB51E0473B097461A2C5B175F03C25ABBE1"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-LNG-01.log",
+      "size_bytes": 2221,
+      "sha256": "46AD4C892E7EA535072657BBA506FFABB80EC6A583582D453C76AA328FEC6C7A"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-MTH-01.log",
+      "size_bytes": 2598,
+      "sha256": "91DAA5FA2C1E3EAD3A58A709C2A8F9A4C1980C59357EBF284830B2FA07DD2660"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-RSN-01.log",
+      "size_bytes": 1543,
+      "sha256": "65E8A71F541AEB61082081201004E53B4E2E48031F7FFE2D83402C161804E3A4"
+    },
+    {
+      "relative_path": "logs/quality/phi-4-mini-instruct-q4_k_m_Q-TOL-01.log",
+      "size_bytes": 1799,
+      "sha256": "9182C47D0EC02802B9B26983FBB72B7D2C351ACE010DEC14041B877E92C15A4E"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-COD-01.log",
+      "size_bytes": 2958,
+      "sha256": "6EEE9B79BD335C668EA2F0897FE22A4B2036BAD603F50ED9F847875782546443"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-GEN-01.log",
+      "size_bytes": 2162,
+      "sha256": "32A4ADB1FEBC0109DB1A49C608AC6CBC62C8A7410FCC9A530B733C43E7970C86"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-LNG-01.log",
+      "size_bytes": 2406,
+      "sha256": "4F2C8B92D1B3E3CF712E242CCA016DD623E00E2E50158BBA610A9710187F52DC"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-MTH-01.log",
+      "size_bytes": 2692,
+      "sha256": "4A72C54B01BEAA80FA4CFB8C607A86602B5E9EF416A83C70D0CABE26101151E1"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-RSN-01.log",
+      "size_bytes": 1547,
+      "sha256": "51B039DA2847E21DF419378C413AE1B40AF73BB3E402D2B7084E62FDBEB25DD5"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-1.5b-instruct-q4_k_m_Q-TOL-01.log",
+      "size_bytes": 1766,
+      "sha256": "291BDBAE46EDF789CDDA90D7B60E07AADC818A637F52A7A8792F9D7CC92D000A"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-COD-01.log",
+      "size_bytes": 2923,
+      "sha256": "A10E8CD00BA1CB9B95DCED3987CB360B954EA4A02105CE232E6A7566B3DA2144"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-GEN-01.log",
+      "size_bytes": 2200,
+      "sha256": "897B9445C8857FBBEA0C5E2A28A85D52137B2B83095BB6AC478D2EB7B73CEE01"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-LNG-01.log",
+      "size_bytes": 2500,
+      "sha256": "81F049337D5E832EC053C029093AC073D2A545C32BF7C11913F20AC2590C9E0C"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-MTH-01.log",
+      "size_bytes": 2744,
+      "sha256": "A2B015840178453185E20F6D77E6B20D9F23DB296194A3CA384D8630AF73115F"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-RSN-01.log",
+      "size_bytes": 1560,
+      "sha256": "77ED9A79767F5B3E15C44CD62669FD7015E309122A76B36FF6FAEE00F7B7F37F"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Coder-1.5B-Instruct-Q3_K_M_Q-TOL-01.log",
+      "size_bytes": 1816,
+      "sha256": "CBFE9D32CD4AB511D1FD4ECB4DD31373097953865A1E760414967DE5F99F0F59"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-COD-01.log",
+      "size_bytes": 2922,
+      "sha256": "42761C1CFD879D0E839AB0861B1DA5390D785D55ED7CEC6C732C4AFBE5E07F83"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-GEN-01.log",
+      "size_bytes": 2085,
+      "sha256": "8D08A88B558E93C7EFE1E05F3FF2B868BB515BE34DCF43EFDAFBCF535EE60DF2"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-LNG-01.log",
+      "size_bytes": 2329,
+      "sha256": "909FAC3AD68F6E3C801C7BC170536196102D7DCD3DD8A815AF49A5B4AE935308"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-MTH-01.log",
+      "size_bytes": 2749,
+      "sha256": "FA2B3F9F43AFCA0DC7FDFC3F39D94A5C4E758186DC7B719C517E624296B8F937"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-RSN-01.log",
+      "size_bytes": 1563,
+      "sha256": "466B62A8E84E34030DB937CF5ED044278C9D9909436A7D98FA76B25482C36D7B"
+    },
+    {
+      "relative_path": "logs/quality/qwen2.5-coder-3b-instruct-q4_k_m_(1)_Q-TOL-01.log",
+      "size_bytes": 1819,
+      "sha256": "D13DC0536CE34A535AA88211EE2860045BF5004E847637D361DAB026275495A0"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-COD-01.log",
+      "size_bytes": 3018,
+      "sha256": "2A6C7685B0B9411B3E12BBF372A1F2D0C9BAB398E95AA90BD84B8C4B430B8563"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-GEN-01.log",
+      "size_bytes": 2289,
+      "sha256": "3BBA21777CEADB1BAA4F7039FE128EF5B13E3D5AA4739BCC70F6A41D46C4240D"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-LNG-01.log",
+      "size_bytes": 3016,
+      "sha256": "A502B1A400F8E0D6F2D79EDF2303A406119A420385B90ACCE806C34AB081D6C7"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-MTH-01.log",
+      "size_bytes": 2792,
+      "sha256": "9ED3EA0B41D59E355B6BF922654F55D70D9879CE37F85698BB8BF1EFC4BEB5EE"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-RSN-01.log",
+      "size_bytes": 2817,
+      "sha256": "0BFEE55B6E84B79B3E7E1ABD06362F95D1D95D3E9417692E0381872F74DD1810"
+    },
+    {
+      "relative_path": "logs/quality/Qwen2.5-Math-1.5B-Instruct-Q4_K_M_Q-TOL-01.log",
+      "size_bytes": 2924,
+      "sha256": "F8381307592079054B763CFBE4523711C461B1509B857FA8352512F551A31300"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-COD-01.log",
+      "size_bytes": 3100,
+      "sha256": "0E11F68E711B4B480DF6B1730C536F47AAF8A5C48F476466B9904D292E074197"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-GEN-01.log",
+      "size_bytes": 2854,
+      "sha256": "8BF54223C53630465D7039466B1E255562FCE4089E1A81709E8C0B3F4DE2753E"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-LNG-01.log",
+      "size_bytes": 2656,
+      "sha256": "BB9AB3220E26C8052129296607705521E66FE30EFB8ABE8DA1D32D29CF03AA7B"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-MTH-01.log",
+      "size_bytes": 2886,
+      "sha256": "5236DC5434D9C684AE98D589C1DBE78747CB24F14AA388372B8FDF4597AD5315"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-RSN-01.log",
+      "size_bytes": 2842,
+      "sha256": "507CA37014F337B3D0373A20FBE808C4EE467ACEE9683C14A2E5E9C6D7C45AAD"
+    },
+    {
+      "relative_path": "logs/quality/qwen3-0.6b-q4_k_m_Q-TOL-01.log",
+      "size_bytes": 2869,
+      "sha256": "96DB9B916B342F94F2F0CE94246E8E521A13B40CA038315B1AD1786A46152326"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-0.6B-tools-Q4_K_M_Q-GEN-01.log",
+      "size_bytes": 2364,
+      "sha256": "7C707B5FFE64B12370123DF445838185B619313985EC93BB08EA851EFBBDB842"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-0.6B-tools-Q4_K_M_Q-TOL-01.log",
+      "size_bytes": 2195,
+      "sha256": "5502472CAAAACF2C1FFD27C525366F0DB0E448DA7C4ECC29A1C725B6BFD7057F"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-COD-01.log",
+      "size_bytes": 3121,
+      "sha256": "2C76DA4634AF0522597899CADB8BCDAACA3669F2152163E0ECA086478354140E"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-GEN-01.log",
+      "size_bytes": 3161,
+      "sha256": "5FD85CA029C821E185CED71292DB217ADAE3EA1E492623009F1E7034C8109996"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-LNG-01.log",
+      "size_bytes": 2702,
+      "sha256": "B6029DC9349F4387431F98DC8707439B1E0A95F4376905953D78F18ED48920A4"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-MTH-01.log",
+      "size_bytes": 2928,
+      "sha256": "8444E6DC3BDB5FBCB7DC15AEE057E0EDF9D3311D53ECDD3FE7252B513C95C18F"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-RSN-01.log",
+      "size_bytes": 2866,
+      "sha256": "E7238478C576AF779E67EA62028D4F18A1FDD0A9D3815E8128C7B9B0F43163FF"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-1.7B-Q4_K_M_Q-TOL-01.log",
+      "size_bytes": 2915,
+      "sha256": "52836DE6980282CE436A84CE2D2B320E21E1FE5EF1C4AB8E7B37B7921D3CC9C3"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-COD-01.log",
+      "size_bytes": 3084,
+      "sha256": "8D7508388DBAF2390462BBE826F9EE573D216D9322AC13395176212C0A53A4C5"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-GEN-01.log",
+      "size_bytes": 3104,
+      "sha256": "FF471D82DBDB766985319C424B639CD28B201894B1F53373149BF1E6A06C6115"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-LNG-01.log",
+      "size_bytes": 2926,
+      "sha256": "6FDF99DF36F959E1A078470E965BB1108BD4EADB9487C2C3623B4D19444A38EF"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-MTH-01.log",
+      "size_bytes": 2886,
+      "sha256": "BD5E3A0F978EAFC968CEE715CB0A5BD869FBB4C1C74B11DC52B46842CED57670"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-RSN-01.log",
+      "size_bytes": 2840,
+      "sha256": "8BDFFD44256F28B7AC26AA70CD60FBEF131EADD9788763B29A2862722E51E954"
+    },
+    {
+      "relative_path": "logs/quality/Qwen3-4B-Q4_K_M_Q-TOL-01.log",
+      "size_bytes": 3014,
+      "sha256": "8EE5A1F5ABADFC8B87A5C17F19451E7B4C4D0D763E2272C677401318317FEA29"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-COD-01.log",
+      "size_bytes": 2820,
+      "sha256": "F3144519C87F588B65E0A10F2A7B1E917D061B53BBA3E880ADCD657A05881EAF"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-GEN-01.log",
+      "size_bytes": 2021,
+      "sha256": "C27B1223C9C202BE4C02D885949AC887D2CBF7916C187F9AF922DC7C3F22E8A3"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-LNG-01.log",
+      "size_bytes": 2310,
+      "sha256": "C34C13D0CAF4DB1C5AB270366CD33E741D782BABB677893B3948610F8525B705"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-MTH-01.log",
+      "size_bytes": 2482,
+      "sha256": "22D0265E2A8CFEFA0B04E48A72B7F14F072DCE73D396D400286D10B193CF3304"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-RSN-01.log",
+      "size_bytes": 1548,
+      "sha256": "71FF6AD508B0EBD259A16A9472F59BB35BF945ECE4D7B7A953329F416990A7F2"
+    },
+    {
+      "relative_path": "logs/quality/SmolLM2-1.7B-Instruct-Q4_K_M_Q-TOL-01.log",
+      "size_bytes": 1738,
+      "sha256": "20AE29C2A760F94C1C9945D2E6579433B8441441BBBC4A1B2C6D8F1AFA775345"
+    },
+    {
+      "relative_path": "logs/specialists/asr_qwen3.log",
+      "size_bytes": 1499,
+      "sha256": "1082E62BBAE31A771A41B08731A448161FAC4FE8FBB7769320A719D837562AC7"
+    },
+    {
+      "relative_path": "logs/specialists/embedding_server.log",
+      "size_bytes": 2005,
+      "sha256": "26C44D2A8887E727C69AFCE1EC45AFFFB8AB5C5FEDA48EFAFBB70E87923220C8"
+    },
+    {
+      "relative_path": "logs/specialists/vision_qwen25vl.log",
+      "size_bytes": 1931,
+      "sha256": "AF3A143AA01449FE9A60CD3567512C94647B4CA059C27A2E12C251A9E90044E1"
+    },
+    {
+      "relative_path": "logs/specialists/embedding_test.json",
+      "size_bytes": 227,
+      "sha256": "2336A89BBF68FE2FAB9E6D961B1CF9FE7044AC4BB98DA30B814B056A37FBFAE7"
+    }
+  ]
+}

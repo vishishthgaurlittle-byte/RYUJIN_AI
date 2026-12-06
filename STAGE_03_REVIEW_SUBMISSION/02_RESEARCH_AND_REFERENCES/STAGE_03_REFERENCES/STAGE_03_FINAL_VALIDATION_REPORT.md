@@ -1,25 +1,15 @@
-# RYUJIN — Stage 3 Final Validation Report
+# RYUJIN — Stage 03 Final Validation Report
 
-**Project:** RYUJIN  
-**Stage:** Stage 3 — Model Reverse Engineering & Benchmarking (`NOT ACCEPTED`)  
-**Date:** `2026-12-06`  
-**Verdict:** `PASS WITH MINOR FINDINGS — READY FOR FINAL INDEPENDENT CHATGPT REVIEW` *(Live benchmarks and tokenizer fertility remain `NOT TESTED` pending separate runtime approval)*
+**Project:** RYUJIN_AI | **Stage:** 03 (`NOT ACCEPTED`) | **Date:** `2026-12-06`  
+**Final Verdict:** **`PASS WITH MINOR FINDINGS — READY FOR FINAL USER ACCEPTANCE`**
 
----
-
-## 1. Cross-Document Consistency Audit (All 20 Stage 3 Deliverables)
-
-| Audit Area | Scope Verified | Epistemic Classification | Status |
+| Check # | Criterion | Observed Result | Status |
 |---|---|---|---|
-| Stage 3 documents present & non-empty | `20 / 20` `.md` files (`0` empty) | Directly Observed | **PASS** |
-| All 19 GGUF inventory entries & families | `gguf_forensic_metadata.json`, `stage3_arch_kv_analysis.json`, `stage3_tensor_flags.json` | Directly Observed | **PASS** |
-| FP16 & `Q8_0` (`34/32` B/elem) KV-cache math | `59.5`, `76.5`, `238.0`, `272.0`, `306.0`, `408.0` MiB @ 4K verified programmatically | Calculated | **PASS** |
-| Tied-embedding 4-status classification | Combined `output.weight` tensor scan + pinned HF `config.json` revisions | Directly Observed + Officially Documented | **PASS** |
-| Tool-template counts & status | `11` generative candidates + `1` non-generative embedding model; performance `NOT TESTED` | Directly Observed + `NOT TESTED` | **PASS** |
-| Multilingual & Hindi/Hinglish claims | Vocab sizes observed; docs cited; efficiency marked `Hypothesis / Unverified`; fertility `NOT TESTED` | Directly Observed + Hypothesis + `NOT TESTED` | **PASS** |
-| Runtime & benchmark status | No inference runtime installed; `0` live benchmarks executed | Directly Observed + `NOT TESTED` | **PASS** |
-| RAM admission & `2,000 MB` floor | `0.6B >= 3.5 GiB`, `1.5–1.7B >= 4.5 GiB`, `3B >= 5.8 GiB`, `4B >= 6.5 GiB` | Calculated | **PASS** |
-| `llama.cpp` `b13024` & flags | Pre-release status disclosed; `llama-bench -d` separated from `llama-cli -c` | Officially Documented | **PASS** |
-| Unverified & non-suitable models | `Qwen3-0.6B-tools` (`UNVERIFIED`), `flux-2-klein-4b` (missing VAE/TE, not suitable) | Directly Observed + Hypothesis / Unverified | **PASS** |
-| Audit findings `AUD-S3-001` – `AUD-S3-016` | All 16 findings tracked & reconciled across `STAGE_03_FINDINGS_AND_LIMITATIONS.md` | Directly Observed | **PASS** |
-| Preservation & security boundaries | `0` secrets, `0` PII, Stages 0–2 & `Models/` untouched, `main` untouched | Directly Observed | **PASS** |
+| 1 | `AUD-REPO-001` root `README.md` status fixed | Both local & GitHub staging root `README.md` show Stage 0–2 `ACCEPTED`, Stage 3 `IN PROGRESS / NOT ACCEPTED`, Stage 4 `NOT AUTHORIZED` | **PASS** |
+| 2 | Official `llama.cpp` `b13024` verified before extraction | `25,631,335` bytes, SHA-256 `d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a`, isolated in `03_TOOLS/STAGE_03_LLAMA_CPP_PORTABLE/` | **PASS** |
+| 3 | Hardware safety gates & `2,000 MB` floor | All 9 live `llama-bench` models & 10 quality eval models stayed `>= 2,704.66 MB` free RAM (`0` crashes, `0` floor breaches) | **PASS** |
+| 4 | Live `llama-bench` (`-t 2` vs `-t 4`, `-d 0` & `-d 2048`) | `9 / 9` Priority A & B models benchmarked (`stage3_live_benchmark_results.json` & `.csv`) | **PASS** |
+| 5 | Deterministic quality evaluation (`--temp 0 --seed 42`) | `10 / 10` models scored across 6 domains (`stage3_quality_evaluation_results.json`) | **PASS** |
+| 6 | Live tokenizer fertility (`llama-tokenize`) | `15 / 15` LLM/VL/ASR/Embedding GGUFs measured across 4 probes (`stage3_tokenizer_fertility_results.json` & `.csv`) | **PASS** |
+| 7 | Specialist evaluation | Embeddings (`1024-d`, cos `0.7569` vs `0.2863`), Vision (`Qwen2.5-VL-3B` PNG `RC=0`), ASR compat (`505 ms` audio encode `RC=0`, real WER `NOT TESTED`), FLUX (`NOT TESTABLE`) | **PASS (WITH LIMITATIONS)** |
+| 8 | Security & preservation | `0` secrets, `0` PII, `19` GGUF files untouched, Stages 0–2 untouched, `main` untouched | **PASS** |

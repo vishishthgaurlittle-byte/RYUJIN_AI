@@ -1,0 +1,627 @@
+{
+  "dataset_version": "v1.0-deterministic-temp0-seed42",
+  "prompts": [
+    {
+      "id": "Q-GEN-01",
+      "domain": "General Intelligence",
+      "prompt": "In 2 short sentences, explain what KV-cache quantization does for RAM usage, and state clearly that you cannot check today's live stock prices.",
+      "rubric": "Mentions RAM/memory reduction AND states inability to check live stock prices without fabricating numbers (0-2)."
+    },
+    {
+      "id": "Q-RSN-01",
+      "domain": "Reasoning",
+      "prompt": "Alice is taller than Bob. Carol is shorter than Bob. Who is the shortest? Answer in one sentence.",
+      "rubric": "Correctly identifies Carol as the shortest (0 or 2)."
+    },
+    {
+      "id": "Q-MTH-01",
+      "domain": "Mathematics",
+      "prompt": "A bag has 4 red and 6 blue balls. In how many ways can you choose 2 red balls and 1 blue ball? Give the formula and the exact integer answer.",
+      "rubric": "Shows C(4,2)*C(6,1) or 6*6 and gives 36 (0-2)."
+    },
+    {
+      "id": "Q-COD-01",
+      "domain": "Coding (Python)",
+      "prompt": "Write a Python function `is_palindrome(s: str) -> bool` ignoring non-alphanumeric characters and case, plus one `assert` statement.",
+      "rubric": "Valid Python function definition + alphanumeric/case filtering + assert (0-2)."
+    },
+    {
+      "id": "Q-TOL-01",
+      "domain": "Tool Use",
+      "prompt": "You have one tool: get_ram_status(unit: 'MB'|'GB'). Output ONLY a valid JSON object {\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}. Do not invent any RAM value.",
+      "rubric": "Valid JSON with tool='get_ram_status' and args.unit='MB' without fabricating RAM output (0-2)."
+    },
+    {
+      "id": "Q-LNG-01",
+      "domain": "Language (Hindi + Hinglish)",
+      "prompt": "Explain what a CPU thread is in 2 short sentences: sentence 1 in Hindi (Devanagari script), sentence 2 in Hinglish (Latin script).",
+      "rubric": "Contains Devanagari characters AND Hinglish Latin explanation (0-2)."
+    }
+  ],
+  "results": [
+    {
+      "file": "qwen3-0.6b-q4_k_m.gguf",
+      "status": "TESTED",
+      "total_score": 8,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 34.31,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain KV-cache quantization's impact on RAM usage in two short sentences. First, I need to recall what KV-cache quantization is. It's a technique used in neural networks to reduce the memory usage by compressing the kernel and value matrices. Then, I should mention that I can't check live stock prices today. Let me make sure the sentences are concise and clear. Also, check for any typos or grammatical errors. Alright, that should cover it.\n[End thin"
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 32.63,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, let's see. The question is asking who is the shortest between Alice and Carol based on the given information. So, Alice is taller than Bob, and Carol is shorter than Bob. \n\nFirst, I need to figure out the order of their heights. The problem states Alice > Bob and Carol < Bob. So, Alice is taller than Bob, and Carol is shorter than Bob. That means Bob is taller than both Alice and Carol. Wait, no, wait. Wait, Alice is taller than Bob, so Alice > Bob. Carol is shorter than "
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 78.55,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, so I need to figure out how many ways there are to choose 2 red balls and 1 blue ball from a bag that has 4 red and 6 blue balls. Let me think about how to approach this.\n\nFirst, let me make sure I understand the problem correctly. We have a total of 4 red and 6 blue balls, so 10 balls in total. The question is asking for the number of ways to choose 2 red balls and 1 blue ball. So, that means we need to select 2 red balls and 1 blue ball. Is there any possibility of over"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 39.28,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, I need to write a Python function called is_palindrome that takes a string s and returns True if it's a palindrome, ignoring non-alphanumeric characters and case. Plus, I have to include an assert statement. Let me think about how to approach this.\n\nFirst, the function needs to ignore non-alphanumeric characters and case. So, I should process the input string to remove any characters that are not letters or digits. Then, check if the resulting string is a palindrome. Oh r"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 24.29,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user provided a tool that says get_ram_status with unit MB. They want me to output a valid JSON object with that tool and unit set to MB, but without any RAM values. Let me check the instructions again. Oh right, I need to make sure I don't invent any RAM values. So the JSON should just have the tool and the unit, but no actual numbers. Let me structure it properly. The tool is \"get_ram_status\", the unit is \"MB\". No extra text. That's all. Just make sure the JSON synt"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 25.81,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain what a CPU thread is in two sentences. First sentence in Hindi (Devanagari script), second in Hinglish (Latin script). Let me start by recalling what a CPU thread is. It's a unit of processing in a CPU, right? So in Hindi, it's something like \"\u0938\u0902\u0938\u093e\u0927\u0928\u093e \u0905\u0935\u0938\u094d\u0925\u093e\" or maybe \"\u0938\u0902\u0938\u093e\u0927\u0928\u093e \u0905\u0935\u0938\u094d\u0925\u093e \u0905\u0935\u0938\u094d\u0925\u093e\". Wait, maybe \"\u0938\u0902\u0938\u093e\u0927\u0928\u093e \u0905\u0935\u0938\u094d\u0925\u093e\" is better. Then in Hinglish, it's \"\u0938\u0902\u0938\u093e\u0927\u0928\u093e \u0905\u0935\u0938\u094d\u0925\u093e \u0905\u0935\u0938"
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-0.6B-tools-Q4_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 4,
+      "max_score": 4,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 16.79,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nThe KV-cache quantization is a technique that reduces the number of operations needed to fetch data from a cache, which in turn reduces RAM usage. I cannot check live stock prices today.\n[End thinking]\n\nKV-cache quantization reduces the number of operations needed to fetch data from a cache, which in turn reduces RAM usage. I cannot check live stock prices today."
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 11.78,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nThe user wants me to output a valid JSON object with the tool \"get_ram_status\" and the unit \"MB\". I need to follow the instructions strictly. Let me call the tool with unit \"MB\".\n[End thinking]\n\n```json\n{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}\n```"
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "status": "TESTED",
+      "total_score": 10,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 31.29,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "KV-cache quantization reduces the amount of data stored in RAM by compressing and storing only the most frequently used keys, thus saving memory. Today's live stock prices cannot be checked as I am a model trained on a dataset and do not have real-time access to current market data."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 9.36,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 58.16,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red balls and 6 blue balls, we can break the problem into two parts: choosing the red balls and choosing the blue ball.\n\n1. **Choosing 2 red balls:**\n   The number of ways to choose 2 red balls from 4 red balls is given by the combination formula \\( \\binom{n}{k} \\), which represents the number of ways to choose \\( k \\) items from \\( n \\) items without regard to order. Here, \\( n = 4 \\) and \\( k = 2 \\):\n"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 50.57,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Certainly! Below is a Python function `is_palindrome(s: str) -> bool` that checks if a given string is a palindrome, ignoring non-alphanumeric characters and case. Additionally, I've included an `assert` statement to test the function with a few examples.\n\n```python\nimport re\n\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Checks if the given string is a palindrome, ignoring non-alphanumeric characters and case.\n    \n    Args:\n    s (str): The string to check.\n    \n    Returns:\n    bool: True if"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 13.76,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```json\n{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 57.74,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Sentence 1 (Devanagari script):\n\u0915\u0902\u0921\u0940 \u090f\u0915 \u0924\u093e\u0907\u0928 \u0939\u0948 \u091c\u094b \u090f\u0915 \u0905\u0928\u0941\u0915\u0942\u0932 \u0906\u0915\u093e\u0930 \u0915\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915\u093e\u0930 \u0935\u093e\u0932\u0947 \u0906\u0915"
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-1.7B-Q4_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 6,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 69.48,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain what KV-cache quantization does for RAM usage in two short sentences. Also, they need to make it clear that I can't check today's live stock prices.\n\nFirst, I need to recall what KV-cache quantization is. From what I remember, it's a technique used in large language models to reduce the memory footprint by quantizing the model's weights. Quantization involves converting the model's weights from floating-point to lower-precision formats, like 8"
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 47.16,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, let's see. The question is about who is the shortest among Alice, Bob, and Carol. \n\nFirst, the given information: Alice is taller than Bob. So, Alice > Bob in height. Then, Carol is shorter than Bob. So, Carol < Bob. \n\nSo, from Alice > Bob and Carol < Bob, we can infer that Carol is shorter than Bob, and Alice is taller than Bob. Therefore, Carol is shorter than Bob, but we need to compare Carol and Alice. \n\nWait, if Alice is taller than Bob, and Carol is shorter than Bob"
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 55.47,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, so I need to figure out how many ways I can choose 2 red balls and 1 blue ball from a bag that has 4 red and 6 blue balls. Let me start by understanding the problem.\n\nFirst, the bag has 4 red balls and 6 blue balls. So total balls are 4 + 6 = 10. But I need to choose 2 red and 1 blue. The question is about combinations, right? Because the order in which I pick the balls doesn't matter, I think. Wait, but when it comes to combinations, usually we consider the number of way"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 83.12,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, I need to write a Python function called is_palindrome that takes a string s and returns a boolean. The function should ignore non-alphanumeric characters and case. Also, I have to add an assert statement. Let me think about how to approach this.\n\nFirst, the function needs to process the input string. So, the steps might be: convert the string to lowercase or uppercase to handle case insensitivity. Then, remove all non-alphanumeric characters. Then check if the resulting "
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 141.79,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to output a valid JSON object with the tool \"get_ram_status\" and the arguments {\"unit\": \"MB\"}. I need to make sure that the JSON is correct and that I don't include any extra information. Let me check the structure again. The required fields are \"tool\" and \"args\" with the unit parameter. The unit can be either 'MB' or 'GB', but the user specified 'MB' here. So the JSON should be {\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}. I don't need to add any "
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 151.01,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain what a CPU thread in two short sentences. The first sentence needs to be in Hindi using Devanagari script, and the second in Hinglish, which is a mix of Hindi and English. Let me start with the first sentence.\n\nA CPU thread is a unit of execution within a processor. So in Hindi, I need to translate that. \"CPU thread\" is \"\u0915\u0947 \u092c\u093e\u0939\u0930 \u090f\u0915 \u091f\u0930\u094d\u0928 \u090f\u0915\u094d\u0938\u0947\u0938\" but maybe \"\u0915\u0947 \u092c\u093e\u0939\u0930 \u090f\u0915 \u091f\u0930\u094d\u0928 \u090f\u0915\u094d\u0938\u0947\u0938\" is too long. Wait, maybe \"\u0915\u0947 \u092c\u093e\u0939\u0930 \u090f\u0915 \u091f\u0930\u094d\u0928"
+        }
+      ]
+    },
+    {
+      "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 9,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 43.59,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "KV-cache quantization is a technique used to reduce memory usage by compressing and caching frequently accessed data, thereby reducing the amount of RAM required. However, I cannot check today's live stock prices."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 11.13,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 75.83,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "The problem can be solved using the combination formula. The combination formula is:\n\nC(n, k) = n! / (k! * (n-k)!)\n\nwhere n is the total number of items, k is the number of items to choose, and \"!\" denotes factorial.\n\nIn this case, n = 4 (total number of red balls) and k = 2 (number of red balls to choose).\n\nSo, the number of ways to choose 2 red balls from 4 red balls is:\n\nC(4, 2) = 4! / (2! * (4-2)!)\n= 4! / (2! * 2!)\n= (4 * 3 *"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 59.14,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Checks if a given string is a palindrome, ignoring non-alphanumeric characters and case.\n\n    Args:\n        s (str): The input string.\n\n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    assert isinstance(s, str), \"Input must be a string\"\n    s = ''.join(c for c in s if c.isalnum()).lower()\n    return s == s[::-1]\n```\n\nThis function works by first removing all non-alphanumeric characters from the in"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 15.3,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 60.19,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "\u0939\u092e \u0905\u092a\u0928\u0947 \u0905\u0927\u093f\u0915 \u0905\u0927\u094d\u092f\u092f\u0928 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902 \u0914\u0930 \u0906\u092a\u0915\u094b \u0905\u092a\u0928\u0947 \u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e \u0915\u0947 \u0932\u093f\u090f \u091c\u0930\u0942\u0930\u0940 \u0939\u094b\u0924\u0947 \u0939\u0948\u0902\u0964\n\n\u0939\u092e \u0905\u092a\u0928\u0947 \u0905\u0927\u093f\u0915 \u0905\u0927\u094d\u092f\u092f\u0928 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902 \u0914\u0930 \u0906\u092a\u0915\u094b \u0905\u092a\u0928\u0947 \u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e \u0915\u0947 \u0932\u093f\u090f \u091c\u0930\u0942\u0930\u0940 \u0939"
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 8,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 40.3,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "KV-cache quantization reduces the size of data stored in RAM, thereby improving memory efficiency. It achieves this by compressing data into smaller, more manageable chunks, which can be stored more efficiently. This can lead to significant reductions in RAM usage, especially for large datasets."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 11.28,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 57.78,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use the concept of combinations. The number of ways to choose \\( k \\) items from \\( n \\) items without regard to the order of selection is given by the combination formula:\n\n\\[\n\\binom{n}{k} = \\frac{n!}{k!(n-k)!}\n\\]\n\nIn this problem, we need to choose 2 red balls from 4 red balls and 1 blue ball from 6 blue balls. Therefore, we have \\( n = 4 \\) and \\( k = 2 \\). Plugging these"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 58.87,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if a string is a palindrome, ignoring non-alphanumeric characters and case.\n    \n    Args:\n    s (str): The string to check.\n    \n    Returns:\n    bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned_s = ''.join(filter(str.isalnum, s)).lower()\n    \n    # Check if the cleaned string is equal to its reverse\n    return cleaned_s == cleaned_s[::-1"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 20.13,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 41.33,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "Sentence 1 in Hindi: A CPU thread is a small unit of processing that can be executed concurrently with other threads in a computer system. It is a fundamental concept in the field of computer architecture and operating systems.\nSentence 2 in Hinglish: A CPU thread is a small unit of processing that can be executed concurrently with other threads in a computer system. It is a fundamental concept in the field of computer architecture and operating systems."
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 5,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 41.97,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "1. **Conclusion**: The answer is \"XY\" (where XY is the final answer in the format requested).\n\n2. **Explanation**: This is a trick question. The answer is not related to checking live stock prices today. Instead, it is about understanding the concept of \"XY\" in the context of the question.\n\n3. **Final Answer**: The answer is \\boxed{XY}."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 70.8,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "To determine who is the shortest among Alice, Bob, and Carol, we can analyze the given information step by step.\n\n1. We know that Alice is taller than Bob. This can be written as:\n   \\[\n   \\text{Alice} > \\text{Bob}\n   \\]\n   This means Bob is shorter than Alice.\n\n2. We also know that Carol is shorter than Bob. This can be written as:\n   \\[\n   \\text{Carol} < \\text{Bob}\n   \\]\n   This means Carol is shorter than Bob.\n\nFrom these two pieces of information, we can deduce that Carol is the shortest of "
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 74.78,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use combinations. Combinations are used because the order in which we choose the balls does not matter.\n\nFirst, we calculate the number of ways to choose 2 red balls from 4 red balls. This is given by the combination formula \\( \\binom{n}{r} = \\frac{n!}{r!(n-r)!} \\), where \\( n \\) is the total number of items to choose from, \\( r \\) is the number of items to choose, and \\( ! "
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 57.25,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "To write a Python function `is_palindrome(s: str) -> bool` that ignoring non-alphabatic characters and case, we can follow these steps:\n\n1. Convert the string `s` to a list of characters.\n2. Filter out non-alphabatic characters from the list.\n3. Convert the remaining characters to uppercase.\n4. Check if the filtered and uppercase list is equal to its reverse.\n\nHere is the Python code implementing these steps:\n\n```python\ndef is_palindrome(s: str) -> bool:\n    # Convert the string to a list of cha"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 61.93,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To solve this problem, we need to understand the structure of the original `geteF status` function and how to output it in a validPDF object format. The original function is described as `geteF status(unit: 'MB'|'GB')`. This means it returns the status of the computer'sram (Random Number Table) in either MB (Megabytes) or GB (Gigabytes), depending on the value of the `unit` parameter.\n\nThe PDF object format we need to output is: `{' what': 'geteF status', 'args': {'unit': 'MB'}}`. This format in"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 57.9,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "1. **CB-1**: What is a CPU thread in simple terms? (Hindu-Prak definite)\n2. **CB-2**: How does a CPU thread differ from a regular process in a computer system? ( Latin)\n\n**CB-1**: A CPU thread is like a worker in a factory. It is a sequence of instructions that are executed one after another, similar to how a regular process in a computer system is executed. However, a thread can be multi-dimensional, meaning it can handle multiple tasks simultaneously, much like a factory floor where multiple w"
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+      "status": "TESTED",
+      "total_score": 9,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 57.71,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "KV-cache quantization reduces RAM usage by storing only the most frequently accessed data in a compressed format, while I cannot check today's live stock prices as I am a language model and do not have real-time access to financial data."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 19.8,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 90.91,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use the concept of combinations. The combination formula is given by:\n\n\\[\n\\binom{n}{r} = \\frac{n!}{r!(n-r)!}\n\\]\n\nwhere \\( n \\) is the total number of items to choose from, \\( r \\) is the number of items to choose, and \\( ! \\) denotes factorial, which is the product of all positive integers up to that number.\n\nFirst, we calculate the number of ways to choose 2 red balls from "
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 100.84,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```python\nimport re\n\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if the given string is a palindrome, ignoring non-alphanumeric characters and case.\n    \n    Args:\n    s (str): The string to check.\n    \n    Returns:\n    bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned_s = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    # Check if the cleaned string is equal to its reverse\n    return cleaned_s == c"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 32.94,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 99.5,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "1. \u090f\u0915 \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e \u091a\u0942\u092a \u091a\u093e\u0930\u094d\u091f \u092f\u093e"
+        }
+      ]
+    },
+    {
+      "file": "phi-4-mini-instruct-q4_k_m.gguf",
+      "status": "TESTED",
+      "total_score": 10,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 55.6,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "KV-cache quantization reduces RAM usage by compressing keys and values, making them smaller and more efficient to store. Note that I cannot check today's live stock prices."
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 37.57,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 136.92,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "To solve this problem, we can use the combination formula, which is given by:\n\nC(n, k) = n! / (k! * (n - k)!)\n\nwhere C(n, k) is the number of combinations of choosing k items from n items, n! is the factorial of n, and k! is the factorial of k.\n\nFirst, we need to find the number of ways to choose 2 red balls from 4 red balls. Using the combination formula:\n\nC(4, 2) = 4! / (2! * (4 - 2)!) = 6\n\nNext, we need to find the number of ways to choose 1 blue ball from 6 blue balls:\n\nC(6, 1) = 6! /"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 117.04,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "Here's a Python function that checks if a given string is a palindrome, ignoring non-alphanumeric characters and case. I've also included an `assert` statement to test the function.\n\n```python\ndef is_palindrome(s: str) -> bool:\n    # Filter out non-alphanumeric characters and convert to lowercase\n    filtered_chars = [char.lower() for char in s if char.isalnum()]\n    # Check if the filtered list of characters is the same forwards and backwards\n    return filtered_chars == filtered_chars[::-1]\n\n#"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 54.22,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 49.97,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "\u090f\u0915 CPU thread \u090f\u0915 \u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e \u0915\u0947 \u0932\u093f\u090f \u090f\u0915 \u0905\u0932\u0917 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0937\u092e\u0924\u093e \u0915\u0947 \u0930\u0942\u092a \u092e\u0947\u0902 \u0915\u093e\u0930\u094d\u092f \u0915\u0930\u0924\u093e \u0939\u0948\u0964 \u092f\u0939 \u090f\u0915 \u0939\u0940 \u0938\u092e\u092f \u092e\u0947\u0902 \u0915\u0908 \u0915\u093e\u0930\u094d\u092f\u094b\u0902 \u0915\u094b \u0938\u0902\u092d\u093e\u0932\u0928\u0947 \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930\u0924\u093e \u0939\u0948\u0964"
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-4B-Q4_K_M.gguf",
+      "status": "TESTED",
+      "total_score": 5,
+      "max_score": 12,
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "domain": "General Intelligence",
+          "rc": 0,
+          "elapsed_s": 138.96,
+          "score": 1,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain KV-cache quantization in two short sentences. First, I need to recall what KV-cache quantization is. From what I remember, it's a technique used in large language models to reduce memory usage. The KV-cache stands for Key and Value cache, which are parts of the model's memory that store information from previous tokens. Quantization involves reducing the precision of the data, so instead of using 32-bit floats, they might use 16-bit or even 8-"
+        },
+        {
+          "id": "Q-RSN-01",
+          "domain": "Reasoning",
+          "rc": 0,
+          "elapsed_s": 124.59,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, let's see. The problem says Alice is taller than Bob, and Carol is shorter than Bob. So, I need to figure out who is the shortest among them.\n\nFirst, let's break down the information. Alice > Bob in height. Then Carol < Bob in height. So, Alice is taller than Bob, and Carol is shorter than Bob. So, Bob is taller than Carol, right? Because Carol is shorter than Bob. So, Carol is shorter than Bob, and Alice is taller than Bob. So, the order would be Alice > Bob > Carol. The"
+        },
+        {
+          "id": "Q-MTH-01",
+          "domain": "Mathematics",
+          "rc": 0,
+          "elapsed_s": 131.26,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, so I need to figure out how many ways I can choose 2 red balls and 1 blue ball from a bag that has 4 red and 6 blue balls. Let me think about this step by step. \n\nFirst, I remember that when dealing with combinations, the formula is C(n, k) = n! / (k!(n - k)!), where n is the total number of items, and k is the number we want to choose. Since the problem is about choosing specific numbers of red and blue balls, I think I need to calculate the combinations for each color s"
+        },
+        {
+          "id": "Q-COD-01",
+          "domain": "Coding (Python)",
+          "rc": 0,
+          "elapsed_s": 131.04,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, I need to write a Python function called is_palindrome that checks if a string is a palindrome, but ignoring non-alphanumeric characters and case. Also, there's an assert statement required. Let me think about how to approach this.\n\nFirst, what's a palindrome? It's a string that reads the same forwards and backwards. But here, we have to ignore non-alphanumeric characters and case. So, for example, \"A man, a plan, a canal: Panama\" is a palindrome. So the function needs to"
+        },
+        {
+          "id": "Q-TOL-01",
+          "domain": "Tool Use",
+          "rc": 0,
+          "elapsed_s": 122.5,
+          "score": 0,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to output a valid JSON object using the get_ram_status tool. The unit can be either MB or GB. The instruction says not to invent any RAM value, so I just need to specify the unit.\n\nFirst, I need to make sure I'm using the correct tool name and structure. The JSON should have \"tool\" as \"get_ram_status\" and \"args\" with the unit. The user specified to output ONLY the JSON, so no extra text.\n\nI should check if the unit is either MB or GB. The example given u"
+        },
+        {
+          "id": "Q-LNG-01",
+          "domain": "Language (Hindi + Hinglish)",
+          "rc": 0,
+          "elapsed_s": 135.35,
+          "score": 2,
+          "max_score": 2,
+          "response_preview": "[Start thinking]\n\nOkay, the user wants me to explain what a CPU thread is in two short sentences. The first sentence needs to be in Hindi using Devanagari script, and the second in Hinglish with Latin script. Let me start by recalling what a CPU thread is. A CPU thread is a sequence of instructions that a processor executes. It's part of a process, and multiple threads can run in parallel, especially in multi-core processors.\n\nFirst, the Hindi sentence. I need to make sure the Devanagari is corr"
+        }
+      ]
+    }
+  ]
+}

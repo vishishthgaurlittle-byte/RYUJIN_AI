@@ -1,20 +1,17 @@
 # RYUJIN — Stage 03 Review Submission (`stage-03/review-submission`)
 
-**Status:** Stage 3 is **NOT ACCEPTED** — all 16 independent ChatGPT audit corrections (`AUD-S3-001` through `AUD-S3-016`) have been applied; live inference benchmarking remains pending separate runtime approval.
+**Status:** **`PASS WITH MINOR FINDINGS — READY FOR FINAL USER ACCEPTANCE`** *(Stage 3 is NOT ACCEPTED until the user explicitly accepts it; Stage 4 remains NOT AUTHORIZED; no permanent model selected)*
 
 ## Package Contents
-- `STAGE_03_CHATGPT_REVIEW_PACKAGE.zip` — Binary ZIP container (`32` entries / `31` files + manifest, `59,491` bytes, SHA-256 `F5F1E136035ED694A017C3524B0DE936DD4F8862F16818A9030795F3F31ACE08`; no Git CRLF/LF normalization applies to `.zip` itself)
-- `STAGE_03_REVIEW_PACKAGE_MANIFEST.md` — Separate text manifest recording exact `CRLF` byte sizes & SHA-256 digests (`31` included files, `0` missing)
+- `STAGE_03_CHATGPT_REVIEW_PACKAGE.zip` — Binary ZIP container (`160` entries / `159` files + manifest, `252,397` bytes, SHA-256 `94305AAF8C41D7FEDFAC221890B03811F6FE10124E66702BB22AAF874214C1BE`; no Git CRLF/LF normalization applies to `.zip` itself)
+- `STAGE_03_REVIEW_PACKAGE_MANIFEST.md` — Separate text manifest recording exact `CRLF` byte sizes & SHA-256 digests (`159` included files, `0` missing)
 - `01_STAGE_DOCUMENTATION/STAGE_03_MODEL_REVERSE_ENGINEERING/` — All 20 Stage 3 Markdown deliverables
-- `02_RESEARCH_AND_REFERENCES/STAGE_03_REFERENCES/` — `stage3_arch_kv_analysis.json`, `stage3_tensor_flags.json`, `STAGE_03_PORTABLE_BENCHMARK_PLAN.md`, `ARCHIVE_VERIFICATION_REPORT.md`, `STAGE_03_FINAL_DOCUMENTATION_CORRECTION_REPORT.md`, `STAGE_03_FINAL_VALIDATION_REPORT.md`, `STAGE_03_FINAL_PUBLICATION_REPORT.md`, and pure-Python stdlib GGUF scripts (`scripts/inspect_gguf_safe.py`, `scripts/extract_stage3_gguf_details.py`, plus historical `scripts/inspect_gguf.py` preserved unexecuted)
-- `02_RESEARCH_AND_REFERENCES/STAGE_02_REFERENCES/` — Stage 2 provenance raw evidence (`gguf_forensic_metadata.json`, `model_sha256_hashes.json`) included solely so reviewers can independently verify Stage 3 calculations
+- `02_RESEARCH_AND_REFERENCES/STAGE_03_REFERENCES/` — 10 Final Stage 3 reports (`STAGE_03_FINAL_*.md`), `ARCHIVE_VERIFICATION_REPORT.md`, `STAGE_03_PORTABLE_BENCHMARK_PLAN.md`, machine-readable benchmark/quality/tokenizer/specialist JSON & CSV evidence (`stage3_benchmark_manifest.json`), benchmark scripts (`scripts/`), and raw logs (`logs/`)
+- `02_RESEARCH_AND_REFERENCES/STAGE_02_REFERENCES/` — Stage 2 provenance raw evidence (`gguf_forensic_metadata.json`, `model_sha256_hashes.json`)
 
-## Audit Corrections Applied (`AUD-S3-001` – `AUD-S3-016`)
-- **First & Second Audits (`AUD-S3-001` – `AUD-S3-013`):** `Q8_0` (`34/32`) KV math, explicit RAM admission thresholds (`>= 6.5 GiB` for Qwen3-4B), `11` generative + `1` embedding tool-template split, 4-status tied-embedding classification with pinned HF `config.json` revisions, qualified multilingual claims + 4-probe tokenizer test spec, and `ARCHIVE_VERIFICATION_REPORT.md` BOM/LF fix (`3,654 - 97 = 3,557`).
-- **Final Documentation Corrections (`AUD-S3-014` – `AUD-S3-016`):**
-  - `AUD-S3-014`: Aligned `AUD-S3-009` severity to `Medium` per original independent audit classification.
-  - `AUD-S3-015`: Updated `AUD-S3-008` and `ARCHIVE_VERIFICATION_REPORT.md` to explicitly reconcile all **4** JSON evidence files (`stage3_arch_kv_analysis.json`, `stage3_tensor_flags.json`, `gguf_forensic_metadata.json`, `model_sha256_hashes.json`).
-  - `AUD-S3-016`: Clearly separated `CRLF` text files, Git `LF` text blobs, the binary `.zip` container, and the manifest.
-
-## Outstanding Work
-- Live `llama-bench` / `llama-cli` execution across the prioritized models (`qwen3-0.6b-q4_k_m`, `Qwen3-1.7B-Q4_K_M`, `qwen2.5-1.5b-instruct-q4_k_m`, and `Qwen3-4B-Q4_K_M` if `>= 6.5 GiB` free RAM) awaits user approval to download and run `llama-b13024-bin-win-cpu-x64.zip`.
+## Live Benchmarking & Audit Summary
+- **Runtime:** Official `ggml-org/llama.cpp` `b13024` (`1.1.1-dev` pre-release, `llama-b13024-bin-win-cpu-x64.zip`, `25,631,335` bytes, SHA-256 `d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a`), CPU-only (`-ngl 0`).
+- **Live Throughput:** `9 / 9` Priority A & B models benchmarked (`qwen3-0.6b-q4_k_m` through `Qwen3-4B-Q4_K_M`, min free RAM `2,704.66 MB` >= `2,000 MB` floor, `0` crashes).
+- **Quality & Tokenizer Fertility:** `10` models scored across 6 deterministic prompts; `15` GGUFs measured across 4 tokenizer fertility probes (`EN`, `HI_DEV`, `HINGLISH`, `CODEMIX`).
+- **Specialists:** `qwen3-embedding-0.6b-q8_0` (`1024-d`, cosine `0.7569` vs `0.2863`), `Qwen2.5-VL-3B` + `mmproj` (synthetic PNG passed), `Qwen3-ASR-0.6B` + `mmproj` (audio projector compatibility passed; real speech WER `NOT TESTED`), `flux-2-klein-4b` (`NOT TESTABLE`).
+- **Audit Closure:** `AUD-S3-001`–`AUD-S3-016` and `AUD-REPO-001` resolved.

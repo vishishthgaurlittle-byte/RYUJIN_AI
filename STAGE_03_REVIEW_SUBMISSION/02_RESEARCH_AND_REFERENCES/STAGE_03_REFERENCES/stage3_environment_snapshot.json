@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-06T18:56:56+0530",
+  "os": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "total_ram_mb": 16260.05,
+  "initial_free_ram_mb": 6582.52,
+  "safety_floor_mb": 2000.0,
+  "runtime_tag": "b13024",
+  "runtime_dir": "03_TOOLS/STAGE_03_LLAMA_CPP_PORTABLE/extracted",
+  "runtime_version_output": "load_backend: loaded RPC backend from A:\\MASTER AI\\RYUJIN_AI\\03_TOOLS\\STAGE_03_LLAMA_CPP_PORTABLE\\extracted\\ggml-rpc.dll\nload_backend: loaded CPU backend from A:\\MASTER AI\\RYUJIN_AI\\03_TOOLS\\STAGE_03_LLAMA_CPP_PORTABLE\\extracted\\ggml-cpu-haswell.dll\nversion: 1.1.1-dev (build 13024, commit 2ed8d0971)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "llama_bench_sha256": "e6aee8a575924aee5079b2cd50668cab26f6244f245c74ba1aff72a281d299d4",
+  "llama_completion_sha256": "35f56c5b959460882cd395e928498f0d2cec0b4ed36b043c3ed538d629055281"
+}

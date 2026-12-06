@@ -1,0 +1,1257 @@
+{
+  "script_version": "v1.0-llama-tokenize-b13024",
+  "probes": [
+    {
+      "id": "EN",
+      "language": "English",
+      "text": "Explain why quantizing KV-cache memory from FP16 to Q8_0 saves RAM at 2048 context length."
+    },
+    {
+      "id": "HI_DEV",
+      "language": "Hindi (Devanagari)",
+      "text": "समझाएं कि 2048 कॉन्टेक्स्ट लंबाई पर FP16 से Q8_0 में KV-कैश मेमोरी को क्वांटाइज़ करने से RAM क्यों बचती है।"
+    },
+    {
+      "id": "HINGLISH",
+      "language": "Hinglish (Latin)",
+      "text": "Samjhao ki 2048 context length par FP16 se Q8_0 mein KV-cache memory quantize karne se RAM kaise bachti hai."
+    },
+    {
+      "id": "CODEMIX",
+      "language": "Code-Mixed Hinglish + Python",
+      "text": "Is `for i in range(10):` loop ko optimize karke fast banao aur `kv_bytes` calculation explain karo."
+    }
+  ],
+  "results": [
+    {
+      "file": "qwen3-0.6b-q4_k_m.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-0.6B-tools-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-1.7B-Q3_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-1.7B-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 29,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.103,
+          "bytes_per_token": 3.103,
+          "tokens_per_word": 1.933,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            36971,
+            1701,
+            3324,
+            1829,
+            659
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 108,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 0.991,
+          "bytes_per_token": 2.287,
+          "tokens_per_word": 5.4,
+          "relative_expansion_vs_en": 3.724,
+          "first_5_ids": [
+            38770,
+            35090,
+            4300,
+            247,
+            18075
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 41,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 2.634,
+          "bytes_per_token": 2.634,
+          "tokens_per_word": 2.158,
+          "relative_expansion_vs_en": 1.414,
+          "first_5_ids": [
+            22750,
+            90,
+            32605,
+            42535,
+            216
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 31,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.194,
+          "bytes_per_token": 3.194,
+          "tokens_per_word": 1.938,
+          "relative_expansion_vs_en": 1.069,
+          "first_5_ids": [
+            4182,
+            2179,
+            1710,
+            2056,
+            281
+          ]
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "phi-4-mini-instruct-q4_k_m.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 24,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.75,
+          "bytes_per_token": 3.75,
+          "tokens_per_word": 1.6,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            176289,
+            4436,
+            8237,
+            6396,
+            119317
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 45,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 2.378,
+          "bytes_per_token": 5.489,
+          "tokens_per_word": 2.25,
+          "relative_expansion_vs_en": 1.875,
+          "first_5_ids": [
+            54247,
+            28631,
+            45588,
+            8059,
+            220
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 33,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.273,
+          "bytes_per_token": 3.273,
+          "tokens_per_word": 1.737,
+          "relative_expansion_vs_en": 1.375,
+          "first_5_ids": [
+            24500,
+            73,
+            54222,
+            3314,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 27,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.667,
+          "bytes_per_token": 3.667,
+          "tokens_per_word": 1.688,
+          "relative_expansion_vs_en": 1.125,
+          "first_5_ids": [
+            3031,
+            2700,
+            1938,
+            575,
+            306
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-4B-Q4_K_S.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-4B-Q4_K_M.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-ASR-0.6B-Q8_0.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "file": "qwen3-embedding-0.6b-q8_0.gguf",
+      "status": "TESTED",
+      "probes": [
+        {
+          "probe_id": "EN",
+          "language": "English",
+          "token_count": 28,
+          "char_count": 90,
+          "utf8_bytes": 90,
+          "word_count": 15,
+          "chars_per_token": 3.214,
+          "bytes_per_token": 3.214,
+          "tokens_per_word": 1.867,
+          "relative_expansion_vs_en": 1.0,
+          "first_5_ids": [
+            840,
+            20772,
+            3170,
+            10272,
+            4849
+          ]
+        },
+        {
+          "probe_id": "HI_DEV",
+          "language": "Hindi (Devanagari)",
+          "token_count": 91,
+          "char_count": 107,
+          "utf8_bytes": 247,
+          "word_count": 20,
+          "chars_per_token": 1.176,
+          "bytes_per_token": 2.714,
+          "tokens_per_word": 4.55,
+          "relative_expansion_vs_en": 3.25,
+          "first_5_ids": [
+            78368,
+            87244,
+            148971,
+            31411,
+            237
+          ]
+        },
+        {
+          "probe_id": "HINGLISH",
+          "language": "Hinglish (Latin)",
+          "token_count": 36,
+          "char_count": 108,
+          "utf8_bytes": 108,
+          "word_count": 19,
+          "chars_per_token": 3.0,
+          "bytes_per_token": 3.0,
+          "tokens_per_word": 1.895,
+          "relative_expansion_vs_en": 1.286,
+          "first_5_ids": [
+            23950,
+            74306,
+            3441,
+            19953,
+            220
+          ]
+        },
+        {
+          "probe_id": "CODEMIX",
+          "language": "Code-Mixed Hinglish + Python",
+          "token_count": 30,
+          "char_count": 99,
+          "utf8_bytes": 99,
+          "word_count": 16,
+          "chars_per_token": 3.3,
+          "bytes_per_token": 3.3,
+          "tokens_per_word": 1.875,
+          "relative_expansion_vs_en": 1.071,
+          "first_5_ids": [
+            3872,
+            1565,
+            1958,
+            600,
+            304
+          ]
+        }
+      ]
+    }
+  ]
+}
