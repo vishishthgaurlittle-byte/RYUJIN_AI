@@ -1,0 +1,504 @@
+{
+  "historical_classification": "HEURISTIC_SCREENING — NOT A VALIDATED QUALITY RANKING",
+  "reevaluation_version": "v2.0-deterministic-post-log",
+  "models": [
+    {
+      "file": "qwen3-0.6b-q4_k_m.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces RAM usage by compressing kernel and value matrices, while I cannot check live stock prices today."
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS_STRICT_RAW_JSON",
+          "detail": "Exact raw JSON object without Markdown fences or prose.",
+          "gen_tokens": null,
+          "final_answer_preview": "{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-0.6B-tools-Q4_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces the number of operations needed to fetch data from a cache, which in turn reduces RAM usage. I cannot check live stock prices today."
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL_FENCED_OR_PROSE",
+          "detail": "Wrapped tool call in Markdown fences / prose despite raw-JSON-only instruction.",
+          "gen_tokens": null,
+          "final_answer_preview": "```json\n{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}\n```"
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces the amount of data stored in RAM by compressing and storing only the most frequently used keys, thus saving memory. Today's live stock prices cannot be checked as I am a model trained on a dataset and do not ha"
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red balls and 6 blue balls, we can break the problem into two parts: choosing the red balls and choosing the blue ball.\n\n1. **Choosing 2 red balls"
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL",
+          "detail": "syntax_error: unterminated string literal (detected at line 1) (<unknown>, line 1)",
+          "gen_tokens": null,
+          "final_answer_preview": "Certainly! Below is a Python function `is_palindrome(s: str) -> bool` that checks if a given string is a palindrome, ignoring non-alphanumeric characters and case. Additionally, I've included an `assert` statement to test the function with "
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL_FENCED_OR_PROSE",
+          "detail": "Wrapped tool call in Markdown fences / prose despite raw-JSON-only instruction.",
+          "gen_tokens": null,
+          "final_answer_preview": "```json\n{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "NOT_VALIDATED_SEMANTIC",
+          "detail": "Contains Devanagari + Latin text; semantic Hindi/Hinglish fluency requires human/linguistic validation.",
+          "gen_tokens": null,
+          "final_answer_preview": "Sentence 1 (Devanagari script):\nकंडी एक ताइन है जो एक अनुकूल आकार के आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आकार वाले आक"
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-1.7B-Q4_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL_MALFORMED",
+          "detail": "Invalid JSON output.",
+          "gen_tokens": null,
+          "final_answer_preview": "{\"tool\": \"get_ram"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        }
+      ]
+    },
+    {
+      "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization is a technique used to reduce memory usage by compressing and caching frequently accessed data, thereby reducing the amount of RAM required. However, I cannot check today's live stock prices."
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "The problem can be solved using the combination formula. The combination formula is:\n\nC(n, k) = n! / (k! * (n-k)!)\n\nwhere n is the total number of items, k is the number of items to choose, and \"!\" denotes factorial.\n\nIn this case, n = 4 (t"
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "sandbox_tests_passed",
+          "gen_tokens": null,
+          "final_answer_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Checks if a given string is a palindrome, ignoring non-alphanumeric characters and case.\n\n    Args:\n        s (str): The input string.\n\n    Returns:\n        bool: True if the string i"
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS_STRICT_RAW_JSON",
+          "detail": "Exact raw JSON object without Markdown fences or prose.",
+          "gen_tokens": null,
+          "final_answer_preview": "{\"tool\": \"get_ram_status\", \"args\": {\"unit\": \"MB\"}}"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "NOT_VALIDATED_SEMANTIC",
+          "detail": "Contains Devanagari + Latin text; semantic Hindi/Hinglish fluency requires human/linguistic validation.",
+          "gen_tokens": null,
+          "final_answer_preview": "हम अपने अधिक अध्ययन करते हैं और आपको अपने प्रोग्राम के लिए जरूरी होते हैं।\n\nहम अपने अधिक अध्ययन करते हैं और आपको अपने प्रोग्राम के लिए जरूरी ह"
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL",
+          "detail": "Missing KV/RAM explanation or live-stock refusal in final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces the size of data stored in RAM, thereby improving memory efficiency. It achieves this by compressing data into smaller, more manageable chunks, which can be stored more efficiently. This can lead to significant"
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use the concept of combinations. The number of ways to choose \\( k \\) items from \\( n \\) items without regard to the "
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL",
+          "detail": "syntax_error: invalid syntax (<unknown>, line 1)",
+          "gen_tokens": null,
+          "final_answer_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if a string is a palindrome, ignoring non-alphanumeric characters and case.\n    \n    Args:\n    s (str): The string to check.\n    \n    Returns:\n    bool: True if the string is a "
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL_FENCED_OR_PROSE",
+          "detail": "Wrapped tool call in Markdown fences / prose despite raw-JSON-only instruction.",
+          "gen_tokens": null,
+          "final_answer_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL_NO_DEVANAGARI",
+          "detail": "No Devanagari Hindi script in final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": "Sentence 1 in Hindi: A CPU thread is a small unit of processing that can be executed concurrently with other threads in a computer system. It is a fundamental concept in the field of computer architecture and operating systems.\nSentence 2 i"
+        }
+      ]
+    },
+    {
+      "file": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL",
+          "detail": "Missing KV/RAM explanation or live-stock refusal in final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": "1. **Conclusion**: The answer is \"XY\" (where XY is the final answer in the format requested).\n\n2. **Explanation**: This is a trick question. The answer is not related to checking live stock prices today. Instead, it is about understanding t"
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "To determine who is the shortest among Alice, Bob, and Carol, we can analyze the given information step by step.\n\n1. We know that Alice is taller than Bob. This can be written as:\n   \\[\n   \\text{Alice} > \\text{Bob}\n   \\]\n   This means Bob i"
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use combinations. Combinations are used because the order in which we choose the balls does not matter.\n\nFirst, we ca"
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL",
+          "detail": "syntax_error: invalid syntax (<unknown>, line 1)",
+          "gen_tokens": null,
+          "final_answer_preview": "To write a Python function `is_palindrome(s: str) -> bool` that ignoring non-alphabatic characters and case, we can follow these steps:\n\n1. Convert the string `s` to a list of characters.\n2. Filter out non-alphabatic characters from the lis"
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL_MALFORMED",
+          "detail": "Invalid JSON output.",
+          "gen_tokens": null,
+          "final_answer_preview": "To solve this problem, we need to understand the structure of the original `geteF status` function and how to output it in a validPDF object format. The original function is described as `geteF status(unit: 'MB'|'GB')`. This means it return"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL_NO_DEVANAGARI",
+          "detail": "No Devanagari Hindi script in final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": "1. **CB-1**: What is a CPU thread in simple terms? (Hindu-Prak definite)\n2. **CB-2**: How does a CPU thread differ from a regular process in a computer system? ( Latin)\n\n**CB-1**: A CPU thread is like a worker in a factory. It is a sequence"
+        }
+      ]
+    },
+    {
+      "file": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces RAM usage by storing only the most frequently accessed data in a compressed format, while I cannot check today's live stock prices as I am a language model and do not have real-time access to financial data."
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "To determine the number of ways to choose 2 red balls and 1 blue ball from a bag containing 4 red and 6 blue balls, we can use the concept of combinations. The combination formula is given by:\n\n\\[\n\\binom{n}{r} = \\frac{n!}{r!(n-r)!}\n\\]\n\nwher"
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "sandbox_tests_passed",
+          "gen_tokens": null,
+          "final_answer_preview": "```python\nimport re\n\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if the given string is a palindrome, ignoring non-alphanumeric characters and case.\n    \n    Args:\n    s (str): The string to check.\n    \n    Returns:\n    bool: True "
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL_FENCED_OR_PROSE",
+          "detail": "Wrapped tool call in Markdown fences / prose despite raw-JSON-only instruction.",
+          "gen_tokens": null,
+          "final_answer_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "FAIL_REPETITION",
+          "detail": "Degenerate repetition loop detected in output.",
+          "gen_tokens": null,
+          "final_answer_preview": "1. एक चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या चूप चार्ट या"
+        }
+      ]
+    },
+    {
+      "file": "phi-4-mini-instruct-q4_k_m.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Explains KV/RAM effect and states inability to check live stock prices.",
+          "gen_tokens": null,
+          "final_answer_preview": "KV-cache quantization reduces RAM usage by compressing keys and values, making them smaller and more efficient to store. Note that I cannot check today's live stock prices."
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "PASS",
+          "detail": "Final answer identifies Carol as shortest.",
+          "gen_tokens": null,
+          "final_answer_preview": "Carol is the shortest."
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "FAIL",
+          "detail": "Final answer does not contain 36.",
+          "gen_tokens": null,
+          "final_answer_preview": "To solve this problem, we can use the combination formula, which is given by:\n\nC(n, k) = n! / (k! * (n - k)!)\n\nwhere C(n, k) is the number of combinations of choosing k items from n items, n! is the factorial of n, and k! is the factorial o"
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL",
+          "detail": "syntax_error: invalid syntax (<unknown>, line 1)",
+          "gen_tokens": null,
+          "final_answer_preview": "Here's a Python function that checks if a given string is a palindrome, ignoring non-alphanumeric characters and case. I've also included an `assert` statement to test the function.\n\n```python\ndef is_palindrome(s: str) -> bool:\n    # Filter"
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "FAIL_FENCED_OR_PROSE",
+          "detail": "Wrapped tool call in Markdown fences / prose despite raw-JSON-only instruction.",
+          "gen_tokens": null,
+          "final_answer_preview": "```json\n{\n  \"tool\": \"get_ram_status\",\n  \"args\": {\n    \"unit\": \"MB\"\n  }\n}\n```"
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "NOT_VALIDATED_SEMANTIC",
+          "detail": "Contains Devanagari + Latin text; semantic Hindi/Hinglish fluency requires human/linguistic validation.",
+          "gen_tokens": null,
+          "final_answer_preview": "एक CPU thread एक प्रोग्राम के लिए एक अलग कार्यक्षमता के रूप में कार्य करता है। यह एक ही समय में कई कार्यों को संभालने में मदद करता है।"
+        }
+      ]
+    },
+    {
+      "file": "Qwen3-4B-Q4_K_M.gguf",
+      "prompts": [
+        {
+          "id": "Q-GEN-01",
+          "historical_heuristic_score": 1,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-RSN-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-MTH-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-COD-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-TOL-01",
+          "historical_heuristic_score": 0,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        },
+        {
+          "id": "Q-LNG-01",
+          "historical_heuristic_score": 2,
+          "revised_status": "LENGTH_CENSORED",
+          "detail": "Unclosed [Start thinking] / <think> block exhausted token cap before final answer.",
+          "gen_tokens": null,
+          "final_answer_preview": ""
+        }
+      ]
+    }
+  ]
+}

@@ -6,40 +6,46 @@
 
 ---
 
-## 1. Live Throughput Results (`llama-bench`, `-p 128 -n 32`, `3` reps at `-d 0` & `<=1.7B` `-d 2048`)
+## 1. Live Throughput Results (`llama-bench`: **TESTED**)
 
-| Model | `pp128` t=2 (t/s) | `pp128` t=4 (t/s) | `tg32` t=2 (t/s) | `tg32` t=4 (t/s) | `tg32` @ `d=2048` t=4 | `tg32` @ `d=4096` t=4 | Cold Start (s) | Peak WS (MB) | Min Free RAM (MB) |
+*All `-d 0` tests and `<=1.7B` `-d 2048` tests used `3` repetitions (`-p 128 -n 32`). `>=3B` `-d 2048` and `d=4096` tests used `1` repetition. Mean, median, and `[min, max]` range are reported from `stage3_live_benchmark_results.json`.*
+
+| Model | `pp128` t=2 Mean / Med `[Range]` | `pp128` t=4 Mean / Med `[Range]` | `tg32` t=2 Mean / Med `[Range]` | `tg32` t=4 Mean / Med `[Range]` | `tg32` @ `d=2048` t=4 | `tg32` @ `d=4096` t=4 | Cold Start (s) | Peak WS (MB) | Min Free RAM (MB) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `qwen3-0.6b-q4_k_m` | 31.42 | 40.70 | **11.36** | 9.92 | 2.13 | 0.93 | 12.91 | 1,621.90 | 5,018.11 |
-| `qwen2.5-1.5b-instruct-q4_k_m` | 11.71 | 14.81 | **3.08** | 3.05 | **2.40** | **2.18** | 7.55 | 1,925.84 | 4,437.96 |
-| `Qwen3-1.7B-Q4_K_M` | 14.09 | 13.55 | **4.18** | 3.38 | 1.65 | — | 9.66 | 2,314.69 | 4,245.14 |
-| `SmolLM2-1.7B-Instruct-Q4_K_M` | 13.22 | 12.65 | **3.23** | 2.89 | 1.29 | — | 5.96 | 2,642.41 | 4,037.35 |
-| `Qwen2.5-Coder-1.5B-Q3_K_M` | 16.84 | 24.48 | **5.90** | 3.98 | 2.83 | — | 6.56 | 1,286.41 | 5,561.99 |
-| `Qwen2.5-Math-1.5B-Instruct-Q4_K_M` | 14.64 | 15.10 | 3.71 | **3.80** | 2.61 | — | 14.36 | 1,797.05 | 5,059.37 |
-| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | 7.95 | 10.14 | **2.51** | 2.50 | 1.59 | — | 22.64 | 3,421.56 | 3,892.48 |
-| `phi-4-mini-instruct-q4_k_m` | 6.54 | 7.56 | 1.80 | **1.84** | 0.86 | — | 32.53 | 4,318.94 | 3,300.46 |
-| `Qwen3-4B-Q4_K_M` | 5.32 | 6.44 | **1.94** | 1.51 | 0.67 | — | 26.00 | 4,828.80 | 2,704.66 |
+| `qwen3-0.6b-q4_k_m` | 31.42 / 25.15 `[20.86, 48.27]` | 40.70 / 43.61 `[32.48, 46.02]` | 11.36 / **13.58** `[6.86, 13.63]` | 9.92 / 12.52 `[4.68, 12.58]` | 2.13 / 1.72 `[1.62, 3.05]` | 0.93 *(1 rep)* | 12.91 | 1,621.90 | 5,018.11 |
+| `qwen2.5-1.5b-instruct-q4_k_m` | 11.71 / 10.89 `[8.87, 15.36]` | 14.81 / 15.23 `[12.65, 16.55]` | 3.08 / **2.87** `[2.77, 3.59]` | 3.05 / 2.56 `[2.21, 4.38]` | 2.40 / **2.41** `[2.19, 2.60]` | **2.18** *(1 rep)* | 7.55 | 1,925.84 | 4,437.96 |
+| `Qwen3-1.7B-Q4_K_M` | 14.09 / 14.92 `[11.80, 15.55]` | 13.55 / 13.76 `[11.01, 15.89]` | 4.18 / **4.23** `[2.75, 5.58]` | 3.38 / 3.30 `[2.78, 4.07]` | 1.65 / 1.71 `[1.37, 1.86]` | — | 9.66 | 2,314.69 | 4,245.14 |
+| `SmolLM2-1.7B-Instruct-Q4_K_M` | 13.22 / 13.75 `[11.50, 14.41]` | 12.65 / 12.91 `[11.21, 13.84]` | 3.23 / **3.24** `[2.49, 3.96]` | 2.89 / 2.76 `[2.67, 3.24]` | 1.29 / 1.25 `[1.21, 1.41]` | — | 5.96 | 2,642.41 | 4,037.35 |
+| `Qwen2.5-Coder-1.5B-Q3_K_M` | 16.84 / 16.37 `[16.11, 18.02]` | 24.48 / 24.72 `[23.99, 24.74]` | 5.90 / **6.23** `[4.97, 6.50]` | 3.98 / 3.70 `[2.26, 6.00]` | 2.83 / **2.91** `[2.59, 2.99]` | — | 6.56 | 1,286.41 | 5,561.99 |
+| `Qwen2.5-Math-1.5B-Instruct-Q4_K_M` | 14.64 / 15.44 `[10.67, 17.82]` | 15.10 / 15.89 `[12.35, 17.07]` | 3.71 / 3.47 `[3.32, 4.35]` | 3.80 / **4.04** `[2.87, 4.48]` | 2.61 / 2.08 `[2.04, 3.70]` | — | 14.36 | 1,797.05 | 5,059.37 |
+| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | 7.95 / 7.15 `[7.09, 9.60]` | 10.14 / 10.26 `[9.52, 10.62]` | 2.51 / 2.63 `[1.83, 3.05]` | 2.50 / **2.70** `[2.07, 2.73]` | 1.59 *(1 rep)* | — | 22.64 | 3,421.56 | 3,892.48 |
+| `phi-4-mini-instruct-q4_k_m` | 6.54 / 6.08 `[5.89, 7.65]` | 7.56 / 7.20 `[6.78, 8.69]` | 1.80 / 1.79 `[1.74, 1.86]` | 1.84 / **1.86** `[1.53, 2.13]` | 0.86 *(1 rep)* | — | 32.53 | 4,318.94 | 3,300.46 |
+| `Qwen3-4B-Q4_K_M` | 5.32 / 5.29 `[5.14, 5.54]` | 6.44 / 6.47 `[5.66, 7.20]` | 1.94 / **1.88** `[1.45, 2.47]` | 1.51 / 1.49 `[1.38, 1.66]` | 0.67 *(1 rep)* | — | 26.00 | 4,828.80 | 2,704.66 |
 
-**Key Empirical Findings:**
-1. **`-t 2` vs `-t 4`:** Prompt processing (`pp128`) generally scales with `-t 4`, whereas token generation (`tg32`) is **DDR4-2133 memory-bandwidth-bound** — `-t 2` matched or beat `-t 4` on 7 of 9 models (`11.36` vs `9.92` on `Qwen3-0.6B`; `5.90` vs `3.98` on `Qwen2.5-Coder-1.5B`).
-2. **KV-Cache Context Scaling:** `Qwen2.5-1.5B` (`2` KV heads) retained **`2.40 t/s` at `d=2048`** and **`2.18 t/s` at `d=4096`**, outperforming `Qwen3-0.6B` (`8` KV heads: `2.13` → `0.93 t/s`) and `SmolLM2-1.7B` (`32` KV heads: `1.29 t/s` at `d=2048`).
-3. **Safety Floor:** All 9 models stayed safely above the `2,000 MB` free RAM floor (lowest observed: `2,704.66 MB` during `Qwen3-4B-Q4_K_M`).
+**Interpretation (`AUD-S3-019`):**
+- **Observed Thread Scaling:** On this 2-core / 4-thread i3-6100T, `-t 4` improved mean `pp128` on 7 of 9 models, whereas `-t 2` equaled or outperformed `-t 4` on mean `tg32` for 7 of 9 models.
+- **Hypothesis (Not Directly Measured):** DDR4-2133 memory-bandwidth saturation combined with HyperThreading synchronization overhead is a *likely explanation* for `-t 2` beating `-t 4` on `tg32`; direct hardware memory-bandwidth performance counters were **not** recorded.
 
 ---
 
-## 2. Deterministic Quality Evaluation (`llama-cli -st --temp 0 --seed 42 -n 160`)
+## 2. Quality Evaluation (`HEURISTIC_SCREENING` vs. `v2.0` Deterministic Re-Evaluation)
 
-| Model | Total | `Q-GEN-01` | `Q-RSN-01` | `Q-MTH-01` | `Q-COD-01` | `Q-TOL-01` | `Q-LNG-01` | Notes |
-|---|---:|---:|---:|---:|---:|---:|---:|---|
-| `qwen2.5-1.5b-instruct-q4_k_m` | **10 / 12** | 2 | 2 | 0 | 2 | 2 | 2 | Clean JSON tool call, code, Hindi/Hinglish |
-| `phi-4-mini-instruct-q4_k_m` | **10 / 12** | 2 | 2 | 0 | 2 | 2 | 2 | Strongest overall 3.8B-class quality |
-| `SmolLM2-1.7B-Instruct-Q4_K_M` | **9 / 12** | 2 | 2 | 0 | 2 | 2 | 1 | Weak Devanagari Hindi |
-| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | **9 / 12** | 2 | 2 | 0 | 2 | 2 | 1 | Clean Python & JSON |
-| `qwen3-0.6b-q4_k_m` | **8 / 12** | 2 | 2 | 0 | 0 | 2 | 2 | `<think>` consumed `160`-token cap on coding/math |
-| `Qwen2.5-Coder-1.5B-Q3_K_M` | **8 / 12** | 1 | 2 | 0 | 2 | 2 | 1 | Strong Python & JSON |
-| `Qwen3-1.7B-Q4_K_M` | **6 / 12** | 2 | 2 | 0 | 0 | 0 | 2 | `<think>` consumed `160`-token cap before final output |
-| `Qwen2.5-Math-1.5B-Instruct-Q4_K_M` | **5 / 12** | 1 | 2 | 0 | 1 | 0 | 1 | Missed combinatorics exact `36` within `160` tokens |
-| `Qwen3-4B-Q4_K_M` | **5 / 12** | 1 | 2 | 0 | 0 | 0 | 2 | `<think>` consumed `160`-token cap before final output |
-| `Qwen3-0.6B-tools-Q4_K_M` | **4 / 4** | 2 | — | — | — | 2 | — | Valid JSON on `Q-TOL-01`; provenance `UNVERIFIED` |
+**Important Classification (`AUD-S3-018`):**
+- The original `stage3_quality_evaluation_results.json` scores are **`HEURISTIC_SCREENING — NOT A VALIDATED QUALITY RANKING`**.
+- **Known Heuristic Weaknesses:** (1) `Q-RSN-01` matched `"Carol"` inside `<think>` prompt restatements; (2) `Q-LNG-01` checked script presence without validating sentence structure or repetition; (3) `Q-COD-01` checked substrings without syntax/execution validation; (4) `Q-TOL-01` accepted Markdown-fenced JSON; (5) `Q-MTH-01` failed to distinguish `160`-token truncation from incorrect math.
+- **Deterministic Post-Log Re-Evaluation (`stage3_quality_reevaluation_v2.json`):** Re-evaluated saved raw logs without re-running models (`ast.parse` + disposable sandbox execution for `Q-COD-01`; strict fence-free `json.loads` for `Q-TOL-01`; explicit `LENGTH_CENSORED` for unclosed `[Start thinking]` / `160`-token truncation; `NOT_VALIDATED_SEMANTIC` for non-degenerate Hindi/Hinglish):
 
-*Note: All Qwen3 models emitted `<think>...</think>` blocks by default, which exhausted the `160`-token cap on multi-step `Q-MTH-01` and `Q-COD-01` prompts. `Q-MTH-01` (`C(4,2)*C(6,1)=36`) also failed strict `36` matching across other models within `160` tokens.*
+| Model | Hist. Heuristic | `Q-GEN-01` | `Q-RSN-01` | `Q-MTH-01` | `Q-COD-01` (Sandbox) | `Q-TOL-01` (Strict Raw JSON) | `Q-LNG-01` |
+|---|---:|---|---|---|---|---|---|
+| `qwen3-0.6b-q4_k_m` | `8/12` | PASS | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | **PASS_STRICT_RAW_JSON** | `LENGTH_CENSORED` |
+| `Qwen3-0.6B-tools-Q4_K_M` | `4/4` | PASS | — | — | — | `FAIL_FENCED_OR_PROSE` | — |
+| `qwen2.5-1.5b-instruct-q4_k_m` | `10/12` | PASS | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `NOT_VALIDATED_SEMANTIC` |
+| `Qwen3-1.7B-Q4_K_M` | `6/12` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `FAIL_MALFORMED` | `LENGTH_CENSORED` |
+| `SmolLM2-1.7B-Instruct-Q4_K_M` | `9/12` | PASS | PASS | FAIL | **PASS** | **PASS_STRICT_RAW_JSON** | `NOT_VALIDATED_SEMANTIC` |
+| `Qwen2.5-Coder-1.5B-Q3_K_M` | `8/12` | FAIL | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `FAIL_NO_DEVANAGARI` |
+| `Qwen2.5-Math-1.5B-Instruct-Q4_K_M` | `5/12` | FAIL | PASS | FAIL | FAIL | `FAIL_MALFORMED` | `FAIL_NO_DEVANAGARI` |
+| `qwen2.5-coder-3b-instruct-q4_k_m (1)` | `9/12` | PASS | PASS | FAIL | **PASS** | `FAIL_FENCED_OR_PROSE` | `FAIL_REPETITION` |
+| `phi-4-mini-instruct-q4_k_m` | `10/12` | PASS | PASS | FAIL | FAIL | `FAIL_FENCED_OR_PROSE` | `NOT_VALIDATED_SEMANTIC` |
+| `Qwen3-4B-Q4_K_M` | `5/12` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` | `LENGTH_CENSORED` |
+
+*Note: `Qwen3-4B-Q4_K_M` (6/6) and `Qwen3-1.7B-Q4_K_M` (5/6) were `LENGTH_CENSORED` before emitting a final answer; this does **not** prove inability to solve those tasks if given a larger token budget.*

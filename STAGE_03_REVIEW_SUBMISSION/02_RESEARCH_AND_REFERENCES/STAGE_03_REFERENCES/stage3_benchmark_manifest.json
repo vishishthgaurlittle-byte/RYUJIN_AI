@@ -3,7 +3,7 @@
   "runtime_tag": "b13024",
   "runtime_asset": "llama-b13024-bin-win-cpu-x64.zip",
   "runtime_asset_sha256": "d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a",
-  "total_artifacts": 123,
+  "total_artifacts": 125,
   "artifacts": [
     {
       "relative_path": "stage3_arch_kv_analysis.json",
@@ -24,6 +24,11 @@
       "relative_path": "stage3_quality_evaluation_results.json",
       "size_bytes": 39703,
       "sha256": "623A3F631400CA8842286832EB43F8E783376950345E213CBE629768705AF748"
+    },
+    {
+      "relative_path": "stage3_quality_reevaluation_v2.json",
+      "size_bytes": 25418,
+      "sha256": "3E54EDFF34BF7D473A9A4B659D3F70CB35152FC743F7853C49673DB3C53DCB31"
     },
     {
       "relative_path": "stage3_specialist_evaluation_results.json",
@@ -64,6 +69,11 @@
       "relative_path": "scripts/inspect_gguf_safe.py",
       "size_bytes": 7269,
       "sha256": "73CD84D894DDEB8EA422B36CD7D74EFF9FE307C6DD184EA78EDC48D084566A93"
+    },
+    {
+      "relative_path": "scripts/re_evaluate_stage3_quality.py",
+      "size_bytes": 7662,
+      "sha256": "21C30D8B59B6BBB9455B9B93101C1ABB5CEE93DE1A1A25BF95C2FB103BA49AF0"
     },
     {
       "relative_path": "scripts/run_stage3_benchmarks.py",

@@ -1,9 +1,11 @@
 # RYUJIN — Stage 03 Final Resource and Stability Report
 
 **Hardware Baseline:** Windows 10 Build 19045, Intel i3-6100T (2C/4T @ 3.20 GHz), Intel HD 530 (0 GB VRAM), 16 GB DDR4-2133 RAM.  
-**Safety Floor:** `>= 2,000 MB` free physical RAM enforced continuously via `GlobalMemoryStatusEx` polling (`0.2s` interval).
+**Safety Floor:** `>= 2,000 MB` free physical RAM.
 
-## 1. Measured Memory & Stability Summary
+## 1. Measured Memory & Stability Summary (`llama-bench` & `llama-completion`)
+
+*Note: Continuous `0.2s` `GlobalMemoryStatusEx` polling was enforced during `run_stage3_benchmarks.py` (`llama-bench` & `llama-completion`). Specialist runs (`run_stage3_specialists.py`) used **pre-run RAM admission gates only** and did **not** continuously poll the `2,000 MB` floor (`AUD-S3-020`).*
 
 | Model | GGUF File (GiB) | Pre-Run Free RAM (GiB) | Gate (GiB) | Measured Peak WS (MB) | Min Free RAM (MB) | Crashes / Aborts |
 |---|---:|---:|---:|---:|---:|---|
@@ -18,6 +20,6 @@
 | `Qwen3-4B-Q4_K_M` | 2.33 | 7.25 | 6.5 | **4,828.80** | **2,704.66** | 0 |
 
 ## 2. Bottlenecks & Safe Execution Profiles (No Permanent Selection)
-1. **Memory-Bandwidth Bottleneck:** Token generation (`tg`) saturates dual-channel DDR4-2133 at **2 threads** (`-t 2`). Using `-t 4` often reduces `tg` due to HyperThreading contention, though `-t 4` accelerates prompt processing (`pp`).
-2. **Process Working Set vs. File Size:** Peak working set includes `mmap`/weight buffers + `FP16` default KV cache in `llama-bench` (`d=2048`/`4096`) + compute scratchpad (~`1.5–2.5 GB` above file size at `4K` context), validating why the conservative `>= 6.5 GiB` gate for `Qwen3-4B` was essential (`min_free = 2,704.66 MB` vs `2,000 MB` floor).
-3. **Recommended Safe CPU Profiles:** Sequential loading only; `-ngl 0`; `-c 2048` default (`-c 4096` safe on `Qwen2.5-1.5B`); `-t 2` for interactive generation; `flux-2-klein-4b` remains **unsuitable** for this host.
+1. **Observed Threading Behavior:** `-t 2` matched or beat `-t 4` on mean `tg32` for 7 of 9 models. DDR4-2133 memory-bandwidth saturation + HyperThreading synchronization overhead is classified as a **likely explanation / hypothesis** (direct memory-bandwidth counters were not recorded).
+2. **Process Working Set vs. File Size:** Peak working set includes `mmap`/weight buffers + `FP16` default KV cache in `llama-bench` + compute scratchpad, validating the conservative `>= 6.5 GiB` gate for `Qwen3-4B` (`min_free = 2,704.66 MB` vs `2,000 MB` floor).
+3. **Safe CPU Profiles:** Sequential loading only; `-ngl 0`; `-c 2048` default (`-c 4096` safe on `Qwen2.5-1.5B`); `-t 2` for interactive generation; `flux-2-klein-4b` remains **`NOT TESTABLE`**.
