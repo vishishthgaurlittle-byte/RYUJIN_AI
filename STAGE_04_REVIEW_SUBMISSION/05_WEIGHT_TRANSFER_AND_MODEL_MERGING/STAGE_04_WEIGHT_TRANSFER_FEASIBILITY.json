@@ -1,0 +1,101 @@
+[
+  {
+    "source_a": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "source_b": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
+    "family_a": "Qwen2.5-1.5B",
+    "family_b": "Qwen2.5-1.5B",
+    "shape_match": "Yes (28L, 1536H, 12Q/2KV, 151936V)",
+    "classification": "TRANSFER_AFTER_CONVERSION",
+    "rationale": "Requires BF16/FP16 Safetensors; Q4_K_M/Q3_K_M GGUFs cannot be directly SLERP/TIES merged without dequantization loss; output.weight tied vs materialized."
+  },
+  {
+    "source_a": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "source_b": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
+    "family_a": "Qwen2.5-1.5B",
+    "family_b": "Qwen2.5-1.5B",
+    "shape_match": "Yes (28L, 1536H, 12Q/2KV, 151936V)",
+    "classification": "TRANSFER_AFTER_CONVERSION",
+    "rationale": "Same base ancestry; requires upstream BF16 Safetensors for TIES/DARE/linear merging."
+  },
+  {
+    "source_a": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
+    "source_b": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+    "family_a": "Qwen2.5-3B",
+    "family_b": "Qwen2.5-VL-3B",
+    "shape_match": "Partial (36L, 2048H, 16Q/2KV)",
+    "classification": "REQUIRES_ADDITIONAL_TRAINING",
+    "rationale": "VL backbone uses M-RoPE & visual token alignment; naive weight merge risks degrading visual grounding."
+  },
+  {
+    "source_a": "qwen3-0.6b-q4_k_m.gguf",
+    "source_b": "Qwen3-0.6B-tools-Q4_K_M.gguf",
+    "family_a": "Qwen3-0.6B",
+    "family_b": "Qwen3-0.6B",
+    "shape_match": "Yes (28L, 1024H, 16Q/8KV, 151936V)",
+    "classification": "NOT_VERIFIED",
+    "rationale": "Shapes match, but Qwen3-0.6B-tools provenance & license are UNVERIFIED."
+  },
+  {
+    "source_a": "qwen3-0.6b-q4_k_m.gguf",
+    "source_b": "qwen3-embedding-0.6b-q8_0.gguf",
+    "family_a": "Qwen3-0.6B",
+    "family_b": "Qwen3-0.6B",
+    "shape_match": "No (151936V vs 151669V; causal vs contrastive)",
+    "classification": "SEPARATE_SPECIALIST_COMPONENT",
+    "rationale": "Embedding model trained with contrastive objective; incompatible with causal LM generation head."
+  },
+  {
+    "source_a": "qwen3-0.6b-q4_k_m.gguf",
+    "source_b": "Qwen3-ASR-0.6B-Q8_0.gguf",
+    "family_a": "Qwen3-0.6B",
+    "family_b": "Qwen3-ASR-0.6B",
+    "shape_match": "Partial (28L, 1024H, 16Q/8KV, qwen3vl)",
+    "classification": "SEPARATE_SPECIALIST_COMPONENT",
+    "rationale": "Audio-conditioned thinker paired with mmproj audio encoder; keep as ASR specialist."
+  },
+  {
+    "source_a": "Qwen3-4B-Q4_K_M.gguf",
+    "source_b": "Qwen3-1.7B-Q4_K_M.gguf",
+    "family_a": "Qwen3-4B",
+    "family_b": "Qwen3-1.7B",
+    "shape_match": "No (36L/2560H vs 28L/2048H)",
+    "classification": "KNOWLEDGE_DISTILLATION_ONLY",
+    "rationale": "Different layer count and hidden dimensions; cannot merge tensors directly."
+  },
+  {
+    "source_a": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "source_b": "Qwen3-1.7B-Q4_K_M.gguf",
+    "family_a": "Qwen2.5-1.5B",
+    "family_b": "Qwen3-1.7B",
+    "shape_match": "No (1536H/2KV/no QK-norm vs 2048H/8KV/QK-norm)",
+    "classification": "KNOWLEDGE_DISTILLATION_ONLY",
+    "rationale": "Different hidden dim, KV heads, and QK-norm tensors."
+  },
+  {
+    "source_a": "phi-4-mini-instruct-q4_k_m.gguf",
+    "source_b": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "family_a": "Phi-4-mini",
+    "family_b": "Qwen2.5-1.5B",
+    "shape_match": "No (32L/3072H/200064V fused QKV vs 28L/1536H/151936V)",
+    "classification": "KNOWLEDGE_DISTILLATION_ONLY",
+    "rationale": "Different architecture, fused QKV/FFN tensors, and vocabulary."
+  },
+  {
+    "source_a": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "source_b": "Qwen3-1.7B-Q4_K_M.gguf",
+    "family_a": "SmolLM2-1.7B",
+    "family_b": "Qwen3-1.7B",
+    "shape_match": "No (24L/32KV MHA/49152V vs 28L/8KV GQA/151936V)",
+    "classification": "KNOWLEDGE_DISTILLATION_ONLY",
+    "rationale": "Different attention (MHA vs GQA), layers, and vocabulary."
+  },
+  {
+    "source_a": "flux-2-klein-4b-Q8_0.gguf",
+    "source_b": "Qwen3-4B-Q4_K_M.gguf",
+    "family_a": "FLUX.2-klein-4B (DiT)",
+    "family_b": "Qwen3-4B (Causal LM)",
+    "shape_match": "No (DiT image diffusion vs Causal LM)",
+    "classification": "NOT_FEASIBLE",
+    "rationale": "Completely distinct generative paradigm and tensor layout."
+  }
+]

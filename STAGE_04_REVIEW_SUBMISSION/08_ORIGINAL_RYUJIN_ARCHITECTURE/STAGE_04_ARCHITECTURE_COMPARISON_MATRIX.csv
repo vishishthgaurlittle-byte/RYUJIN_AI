@@ -1,0 +1,5 @@
+candidate_id,name,params_core,kv_heads,vocab_size,weight_init,distillation,local_ram_fit,recommended
+A,RYUJIN-1.5B-Scratch,1.5B,2,128000-200064,Random init,Multi-teacher from scratch,High (~1.0 GiB Q4_K_M),No (high pretrain cost)
+B,RYUJIN-Hybrid-1.5B,1.54B-1.8B,2,151936 or 200064,TIES-merged Qwen2.5-1.5B BF16 OR fresh QK-Norm continued pretrain,Multi-teacher + Original Personality SFT/DPO,High (~1.0-1.2 GiB Q4_K_M; ~60 MiB KV@4K),YES (Primary)
+C,RYUJIN-Monolithic-4B+,4.0B+,8,151936+,Mixed,Multi-teacher,Low (0.67 t/s @ 2K; 4.8 GiB WS),No
+D,Stock-Router-Wrapper,N/A,N/A,N/A,Stock GGUFs,None,Moderate,REJECTED (violates vision)
