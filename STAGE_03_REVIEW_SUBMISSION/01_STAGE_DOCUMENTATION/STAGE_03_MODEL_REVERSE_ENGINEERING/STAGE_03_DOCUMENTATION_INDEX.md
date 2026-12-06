@@ -21,4 +21,10 @@
 19. `STAGE_03_VALIDATION_REPORT.md`
 20. `STAGE_03_DOCUMENTATION_INDEX.md`
 
-Supporting evidence: `02_RESEARCH_AND_REFERENCES\STAGE_03_REFERENCES\stage3_arch_kv_analysis.json`
+Supporting evidence & scripts in `02_RESEARCH_AND_REFERENCES\STAGE_03_REFERENCES\`:
+- `stage3_arch_kv_analysis.json`
+- `stage3_tensor_flags.json`
+- `STAGE_03_PORTABLE_BENCHMARK_PLAN.md`
+- `scripts\inspect_gguf_safe.py` (safe read-only CLI inspector)
+- `scripts\inspect_gguf.py` (historical Stage 2 script — preserved, not executed)
+- `scripts\extract_stage3_gguf_details.py`

@@ -2,9 +2,10 @@
 
 **Observed Host RAM Before Stage 3:** `7,509 MB` (`7.33 GiB`) free out of `16,260 MB` (`15.88 GiB`) total.
 
-1. **Memory Safety Threshold:** Maintain `>= 2,000 MB` free RAM at all times (`~5.3 GiB` maximum safe budget for any single model + KV cache + runtime overhead when idle RAM is `7.33 GiB`).
-2. **Stability Findings (Static):**
-   - `0.6B`–`1.7B` Qwen2.5/Qwen3 models (`0.37–1.19 GiB` weights + `112–448 MiB` KV@4K) fit well inside the `5.3 GiB` ceiling.
-   - `3B`–`4B` models (`1.96–2.58 GiB` weights + `144–576 MiB` KV@4K) approach `3–4 GiB` total RSS and **must** run sequentially with `ctx <= 4096`.
-   - `32K+` context windows on Qwen3 (`3.5–4.5 GiB` KV), Phi-4-mini (`4.0–16.0 GiB` KV), or SmolLM2 (`6.0 GiB` KV@32K) will exhaust free RAM and trigger severe Windows pagefile thrashing.
-   - No stress tests or inference runs were executed in Stage 3 (awaiting runtime approval).
+1. **Mandatory Free-RAM Safety Floor:** **Always maintain `>= 2,000 MB` (`~1.95 GiB`) free physical RAM.** Abort any benchmark immediately if free RAM approaches `2,000 MB`.
+2. **Pre-Run RAM Admission Thresholds (Consistent Across All Stage 3 Plans):**
+   - **0.6B class** (`~0.8–1.2 GiB` est. peak RSS): Require **`>= 3.5 GiB`** free RAM before launch.
+   - **1.5B–1.7B class** (`~1.3–2.5 GiB` est. peak RSS): Require **`>= 4.5 GiB`** free RAM before launch.
+   - **3B class** (`~2.6–3.6 GiB` est. peak RSS): Require **`>= 5.8 GiB`** free RAM before launch.
+   - **4B class (`Qwen3-4B-Q4_K_M`, `~3.2–4.4 GiB` est. peak RSS):** Require **`>= 6.5 GiB` (`6,656 MiB`)** free RAM before launch (ensures `6.5 - 4.4 = 2.1 GiB > 2,000 MB` safety floor).
+3. **Stability Rules:** Sequential single-model execution only; `c <= 4096` (or `c = 2048` for 3B–4B); no long stress tests; zero live runs executed in Stage 3.

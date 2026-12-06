@@ -9,9 +9,12 @@
     "heads_kv": null,
     "head_dim": null,
     "kv_fp16_bytes_per_tok": null,
-    "kv_q8_bytes_per_tok": null,
+    "kv_q8_0_bytes_per_tok": null,
     "kv_fp16_4k_mib": null,
+    "kv_q8_0_4k_mib": null,
     "kv_fp16_32k_mib": null,
+    "kv_q8_0_32k_mib": null,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": null,
     "rope_base": null,
     "rms_eps": null,
@@ -19,7 +22,15 @@
     "eos_id": null,
     "pad_id": null,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": false,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "flux-2-klein-4b-Q8_0.gguf",
@@ -31,9 +42,12 @@
     "heads_kv": null,
     "head_dim": null,
     "kv_fp16_bytes_per_tok": null,
-    "kv_q8_bytes_per_tok": null,
+    "kv_q8_0_bytes_per_tok": null,
     "kv_fp16_4k_mib": null,
+    "kv_q8_0_4k_mib": null,
     "kv_fp16_32k_mib": null,
+    "kv_q8_0_32k_mib": null,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": null,
     "rope_base": null,
     "rms_eps": null,
@@ -41,7 +55,15 @@
     "eos_id": null,
     "pad_id": null,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": false,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
@@ -53,9 +75,12 @@
     "heads_kv": null,
     "head_dim": null,
     "kv_fp16_bytes_per_tok": null,
-    "kv_q8_bytes_per_tok": null,
+    "kv_q8_0_bytes_per_tok": null,
     "kv_fp16_4k_mib": null,
+    "kv_q8_0_4k_mib": null,
     "kv_fp16_32k_mib": null,
+    "kv_q8_0_32k_mib": null,
+    "kv_note": "Decoder KV only; excludes vision/audio encoder, projector, and activation memory",
     "max_ctx": null,
     "rope_base": null,
     "rms_eps": null,
@@ -63,7 +88,15 @@
     "eos_id": null,
     "pad_id": null,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": false,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
@@ -75,9 +108,12 @@
     "heads_kv": null,
     "head_dim": null,
     "kv_fp16_bytes_per_tok": null,
-    "kv_q8_bytes_per_tok": null,
+    "kv_q8_0_bytes_per_tok": null,
     "kv_fp16_4k_mib": null,
+    "kv_q8_0_4k_mib": null,
     "kv_fp16_32k_mib": null,
+    "kv_q8_0_32k_mib": null,
+    "kv_note": "Decoder KV only; excludes vision/audio encoder, projector, and activation memory",
     "max_ctx": null,
     "rope_base": null,
     "rms_eps": null,
@@ -85,7 +121,15 @@
     "eos_id": null,
     "pad_id": null,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": false,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "phi-4-mini-instruct-q4_k_m.gguf",
@@ -97,9 +141,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 131072,
-    "kv_q8_bytes_per_tok": 65536,
+    "kv_q8_0_bytes_per_tok": 69632.0,
     "kv_fp16_4k_mib": 512.0,
+    "kv_q8_0_4k_mib": 272.0,
     "kv_fp16_32k_mib": 4096.0,
+    "kv_q8_0_32k_mib": 2176.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 131072,
     "rope_base": 10000.0,
     "rms_eps": 9.999999747378752e-06,
@@ -107,7 +154,15 @@
     "eos_id": 199999,
     "pad_id": 199999,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
@@ -119,9 +174,12 @@
     "heads_kv": 2,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 28672,
-    "kv_q8_bytes_per_tok": 14336,
+    "kv_q8_0_bytes_per_tok": 15232.0,
     "kv_fp16_4k_mib": 112.0,
+    "kv_q8_0_4k_mib": 59.5,
     "kv_fp16_32k_mib": 896.0,
+    "kv_q8_0_32k_mib": 476.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 32768,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -129,7 +187,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "Qwen2.5-Coder-1.5B-Instruct-Q3_K_M.gguf",
@@ -141,9 +207,12 @@
     "heads_kv": 2,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 28672,
-    "kv_q8_bytes_per_tok": 14336,
+    "kv_q8_0_bytes_per_tok": 15232.0,
     "kv_fp16_4k_mib": 112.0,
+    "kv_q8_0_4k_mib": 59.5,
     "kv_fp16_32k_mib": 896.0,
+    "kv_q8_0_32k_mib": 476.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 32768,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -151,7 +220,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "qwen2.5-coder-3b-instruct-q4_k_m (1).gguf",
@@ -163,9 +240,12 @@
     "heads_kv": 2,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 36864,
-    "kv_q8_bytes_per_tok": 18432,
+    "kv_q8_0_bytes_per_tok": 19584.0,
     "kv_fp16_4k_mib": 144.0,
+    "kv_q8_0_4k_mib": 76.5,
     "kv_fp16_32k_mib": 1152.0,
+    "kv_q8_0_32k_mib": 612.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 32768,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -173,7 +253,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "Qwen2.5-Math-1.5B-Instruct-Q4_K_M.gguf",
@@ -185,9 +273,12 @@
     "heads_kv": 2,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 28672,
-    "kv_q8_bytes_per_tok": 14336,
+    "kv_q8_0_bytes_per_tok": 15232.0,
     "kv_fp16_4k_mib": 112.0,
+    "kv_q8_0_4k_mib": 59.5,
     "kv_fp16_32k_mib": 896.0,
+    "kv_q8_0_32k_mib": 476.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 4096,
     "rope_base": 10000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -195,7 +286,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
@@ -207,9 +306,12 @@
     "heads_kv": 2,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 36864,
-    "kv_q8_bytes_per_tok": 18432,
+    "kv_q8_0_bytes_per_tok": 19584.0,
     "kv_fp16_4k_mib": 144.0,
+    "kv_q8_0_4k_mib": 76.5,
     "kv_fp16_32k_mib": 1152.0,
+    "kv_q8_0_32k_mib": 612.0,
+    "kv_note": "Decoder KV only; excludes vision/audio encoder, projector, and activation memory",
     "max_ctx": 128000,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -217,7 +319,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   },
   {
     "file": "qwen3-0.6b-q4_k_m.gguf",
@@ -229,9 +339,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -239,7 +352,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-0.6B-tools-Q4_K_M.gguf",
@@ -251,9 +372,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -261,7 +385,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-1.7B-Q3_K_M.gguf",
@@ -273,9 +405,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -283,7 +418,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-1.7B-Q4_K_M.gguf",
@@ -295,9 +438,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -305,7 +451,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-4B-Q4_K_M.gguf",
@@ -317,9 +471,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 147456,
-    "kv_q8_bytes_per_tok": 73728,
+    "kv_q8_0_bytes_per_tok": 78336.0,
     "kv_fp16_4k_mib": 576.0,
+    "kv_q8_0_4k_mib": 306.0,
     "kv_fp16_32k_mib": 4608.0,
+    "kv_q8_0_32k_mib": 2448.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -327,7 +484,15 @@
     "eos_id": 151645,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-4B-Q4_K_S.gguf",
@@ -339,9 +504,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 147456,
-    "kv_q8_bytes_per_tok": 73728,
+    "kv_q8_0_bytes_per_tok": 78336.0,
     "kv_fp16_4k_mib": 576.0,
+    "kv_q8_0_4k_mib": 306.0,
     "kv_fp16_32k_mib": 4608.0,
+    "kv_q8_0_32k_mib": 2448.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 40960,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -349,7 +517,15 @@
     "eos_id": 151645,
     "pad_id": 151654,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": true,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "Qwen3-ASR-0.6B-Q8_0.gguf",
@@ -361,9 +537,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Decoder KV only; excludes vision/audio encoder, projector, and activation memory",
     "max_ctx": 65536,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -371,7 +550,15 @@
     "eos_id": 151645,
     "pad_id": null,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": true,
+      "tied_embeddings_inferred_from_absent_output_weight": false,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "qwen3-embedding-0.6b-q8_0.gguf",
@@ -383,9 +570,12 @@
     "heads_kv": 8,
     "head_dim": 128,
     "kv_fp16_bytes_per_tok": 114688,
-    "kv_q8_bytes_per_tok": 57344,
+    "kv_q8_0_bytes_per_tok": 60928.0,
     "kv_fp16_4k_mib": 448.0,
+    "kv_q8_0_4k_mib": 238.0,
     "kv_fp16_32k_mib": 3584.0,
+    "kv_q8_0_32k_mib": 1904.0,
+    "kv_note": "Theoretical single-pass encoder/forward KV only; not persistent autoregressive generation cache",
     "max_ctx": 32768,
     "rope_base": 1000000.0,
     "rms_eps": 9.999999974752427e-07,
@@ -393,7 +583,15 @@
     "eos_id": 151643,
     "pad_id": 151643,
     "chat_template_has_think": false,
-    "chat_template_has_tools": true
+    "chat_template_has_tools_string": true,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": true,
+      "has_attn_k_norm": true
+    }
   },
   {
     "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
@@ -405,9 +603,12 @@
     "heads_kv": 32,
     "head_dim": 64,
     "kv_fp16_bytes_per_tok": 196608,
-    "kv_q8_bytes_per_tok": 98304,
+    "kv_q8_0_bytes_per_tok": 104448.0,
     "kv_fp16_4k_mib": 768.0,
+    "kv_q8_0_4k_mib": 408.0,
     "kv_fp16_32k_mib": 6144.0,
+    "kv_q8_0_32k_mib": 3264.0,
+    "kv_note": "Theoretical decoder KV cache only; excludes runtime/activation overhead",
     "max_ctx": 8192,
     "rope_base": 130000.0,
     "rms_eps": 9.999999747378752e-06,
@@ -415,6 +616,14 @@
     "eos_id": 2,
     "pad_id": 2,
     "chat_template_has_think": false,
-    "chat_template_has_tools": false
+    "chat_template_has_tools_string": false,
+    "is_generative_tool_capable_candidate": false,
+    "tensor_flags": {
+      "has_token_embd_weight": true,
+      "has_output_weight": false,
+      "tied_embeddings_inferred_from_absent_output_weight": true,
+      "has_attn_q_norm": false,
+      "has_attn_k_norm": false
+    }
   }
 ]
