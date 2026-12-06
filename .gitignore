@@ -1,0 +1,37 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Models, binaries & large artifacts
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar.gz
+*.tgz
+
+# Python / Node / Rust local environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+target/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.bak
