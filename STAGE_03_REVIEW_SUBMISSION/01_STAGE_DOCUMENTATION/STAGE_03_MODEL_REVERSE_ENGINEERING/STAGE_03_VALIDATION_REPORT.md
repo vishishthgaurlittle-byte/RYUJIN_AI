@@ -11,4 +11,7 @@
 | 4 | `Qwen3-4B` RAM admission & `llama-bench -d` corrected | Admission raised to `>= 6.5 GiB`; `-d` vs `llama-cli -c` separated | **PASS** |
 | 5 | `qwen3-embedding` excluded from generative tool-calling | `is_generative_tool_capable_candidate: false` | **PASS** |
 | 6 | `b13024` pre-release & JSON `CRLF`→`LF` differences documented | Disclosed in benchmark plan, findings, & archive verification report | **PASS** |
-| 7 | Stages 0–2 & `A:\MASTER AI\Models\` preserved; `main` untouched | Verified untouched; zero installs; zero live runs | **PASS** |
+| 7 | Archive BOM/LF arithmetic (`AUD-S3-009`) & Git blob hashes | `model_sha256_hashes.json` (`3,654 - 97 = 3,557` bytes, BOM `EF BB BF`) verified against `git cat-file blob` | **PASS** |
+| 8 | Tool-template count (`AUD-S3-010`) & multilingual qualification (`AUD-S3-012`) | `11` generative + `1` embedding distinguished; tokenizer fertility marked `NOT TESTED` with 4-probe spec | **PASS** |
+| 9 | Tied-embedding 4-status classification (`AUD-S3-011`) & pinned sources (`AUD-S3-013`) | Pinned HF `config.json` SHAs & `tie_word_embeddings` verified; org-level links replaced | **PASS** |
+| 10 | Stages 0–2 & `A:\MASTER AI\Models\` preserved; `main` untouched | Verified untouched; zero installs; zero live runs | **PASS** |
