@@ -1,0 +1,37 @@
+{
+  "experiment_id": "EXP-PROTO-001",
+  "model_name": "RYUJIN-Proto-v0.1",
+  "unique_parameters": 870016,
+  "vocab_size": 642,
+  "dataset_manifest": {
+    "source": "ryujin_proto_corpus.jsonl",
+    "train_count": 8,
+    "val_count": 2,
+    "rejected": {
+      "empty": 0,
+      "pii_secret": 1,
+      "duplicate": 1
+    },
+    "train_sha256": "3EE297DBD2E0D060D65DAB16FA4AA04DA6CAD961905BE9C22235C4B692B38BF6",
+    "val_sha256": "4F6CF0FE9D534185830481DA2B365E7AD745AA5F407A6D9BE43C8173E41982D2"
+  },
+  "steps": 40,
+  "loss_initial": 63.0919,
+  "loss_final": 0.1008,
+  "checkpoint_manifest": {
+    "model_name": "RYUJIN-Proto-v0.1",
+    "unique_parameters": 870016,
+    "weights_file": "model.safetensors",
+    "weights_size_bytes": 3484616,
+    "weights_sha256": "8DB4211FB8B3B2757C11830D5F3A900C5D3DE19A7599F1E2E431E62796B4E33C",
+    "metadata": {
+      "steps": 40,
+      "loss_start": 63.09189987182617,
+      "loss_end": 0.10076463222503662
+    }
+  },
+  "sample_generation": "Grouped-Query Attention with a Python sum helper.",
+  "free_ram_before_mb": 7299.46,
+  "free_ram_after_mb": 6370.16,
+  "elapsed_s": 45.99
+}

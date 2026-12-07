@@ -1,0 +1,12 @@
+{
+  "model_name": "RYUJIN-Proto-v0.1",
+  "unique_parameters": 870016,
+  "weights_file": "model.safetensors",
+  "weights_size_bytes": 3484616,
+  "weights_sha256": "8DB4211FB8B3B2757C11830D5F3A900C5D3DE19A7599F1E2E431E62796B4E33C",
+  "metadata": {
+    "steps": 40,
+    "loss_start": 63.09189987182617,
+    "loss_end": 0.10076463222503662
+  }
+}

@@ -1,0 +1,12 @@
+source_model,target_role,shared_ancestry,tensor_shape_match,classification,notes
+Qwen2.5-1.5B-Instruct,RYUJIN-Core (Path 1 BF16 Init),Qwen2.5-1.5B base,Exact (28L/1536H/12Q/2KV),TRANSFERABLE WITH ADAPTATION,Requires BF16 Safetensors + TIES/DARE-TIES; GGUF Q4_K_M cannot be merged directly
+Qwen2.5-Coder-1.5B-Instruct,RYUJIN-Core Coding Init,Qwen2.5-1.5B base,Exact (28L/1536H/12Q/2KV),TRANSFERABLE WITH ADAPTATION,Same Qwen2.5-1.5B base; compatible for BF16 TIES merge
+Qwen2.5-Math-1.5B-Instruct,RYUJIN-Core Math Init,Qwen2.5-1.5B base,Exact (28L/1536H/12Q/2KV),TRANSFERABLE WITH ADAPTATION,Same Qwen2.5-1.5B base; compatible for BF16 TIES merge
+Qwen3-4B / Qwen3-1.7B,RYUJIN-Core Reasoning Teacher,None with Qwen2.5,No (36L/2560H & 28L/2048H + QK-Norm),DISTILLATION ONLY,Sequence & rationale distillation on external GPU
+Phi-4-mini-instruct,RYUJIN-Core Reasoning/Hindi Teacher,None (Phi-3 arch),No (32L/3072H fused QKV + 200K vocab),DISTILLATION ONLY,Incompatible tensor layout & tokenizer
+SmolLM2-1.7B-Instruct,RYUJIN-Core Efficiency Teacher,None (Llama MHA),No (24L/32KV MHA + 49K vocab),DISTILLATION ONLY,Incompatible attention & tokenizer
+Qwen2.5-VL-3B + mmproj,Vision Specialist,Qwen2.5-3B + ViT,No (M-RoPE + ViT),SPECIALIST INTEGRATION,Keep separate (Qwen Research License non-commercial)
+Qwen3-ASR-0.6B + mmproj,Audio/ASR Specialist,Qwen3-0.6B + Audio Enc,No (Audio encoder),SPECIALIST INTEGRATION,Keep separate ASR specialist
+Qwen3-Embedding-0.6B,Retrieval Specialist,Qwen3-0.6B contrastive,No (151669 vocab contrastive),SPECIALIST INTEGRATION,Keep separate 1024-d retrieval encoder
+FLUX.2-klein-4B,Image Gen Specialist,DiT flow-matching,No (DiT),INCOMPATIBLE,Distinct diffusion architecture; missing VAE/TE
+Qwen3-0.6B-tools,Excluded,Unknown,Unverified,UNKNOWN,UNVERIFIED provenance/license; excluded

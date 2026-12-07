@@ -1,0 +1,12 @@
+{
+  "source": "ryujin_proto_corpus.jsonl",
+  "train_count": 8,
+  "val_count": 2,
+  "rejected": {
+    "empty": 0,
+    "pii_secret": 1,
+    "duplicate": 1
+  },
+  "train_sha256": "3EE297DBD2E0D060D65DAB16FA4AA04DA6CAD961905BE9C22235C4B692B38BF6",
+  "val_sha256": "4F6CF0FE9D534185830481DA2B365E7AD745AA5F407A6D9BE43C8173E41982D2"
+}
